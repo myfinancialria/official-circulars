@@ -1,20 +1,20 @@
 {
  "site": "myfinancial · Official Circulars",
- "generated_at": "2026-11-28T12:59:47+00:00",
+ "generated_at": "2026-11-28T20:56:17+00:00",
  "sources": {
   "SEBI": {
    "feed": "https://www.sebi.gov.in/sebirss.xml",
-   "ok": false,
-   "last_success": "2026-11-27T13:52:38+00:00",
+   "ok": true,
+   "last_success": "2026-11-28T20:56:17+00:00",
    "last_count": 30,
-   "last_new": 11,
-   "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+   "last_new": 2,
+   "error": null,
    "last_attempt": "2026-11-28T12:59:47+00:00"
   },
   "NSE": {
    "feed": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
    "ok": true,
-   "last_success": "2026-11-28T12:59:47+00:00",
+   "last_success": "2026-11-28T20:56:17+00:00",
    "last_count": 26,
    "last_new": 0,
    "error": null
@@ -22,14 +22,36 @@
   "BSE": {
    "feed": "https://www.bseindia.com/data/xml/notices.xml",
    "ok": true,
-   "last_success": "2026-11-28T12:59:47+00:00",
-   "last_count": 42,
-   "last_new": 0,
+   "last_success": "2026-11-28T20:56:17+00:00",
+   "last_count": 2,
+   "last_new": 2,
    "error": null
   }
  },
- "count": 4595,
+ "count": 4599,
  "items": [
+  {
+   "id": "c9ca91e75e5b",
+   "source": "BSE",
+   "title": "Offer to Buy – Acquisition Window (Takeover) for MAYUR LEATHER PRODUCTS LTD– Live Activities Schedule",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261128-2/20261128-2.pdf",
+   "date": "2026-11-28",
+   "time": "22:23",
+   "category": "Notice",
+   "ref": "20261128-2",
+   "first_seen": "2026-11-28T20:56:17+00:00"
+  },
+  {
+   "id": "bd8ea794ae95",
+   "source": "BSE",
+   "title": "Offer to Buy – Acquisition Window (Takeover) for TUSALDAH LTD– Live Activities Schedule",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261128-1/20261128-1.pdf",
+   "date": "2026-11-28",
+   "time": "22:22",
+   "category": "Notice",
+   "ref": "20261128-1",
+   "first_seen": "2026-11-28T20:56:17+00:00"
+  },
   {
    "id": "b6661439d75f",
    "source": "BSE",
@@ -713,6 +735,17 @@
    "first_seen": "2026-11-27T13:52:38+00:00"
   },
   {
+   "id": "95d8152da9ab",
+   "source": "SEBI",
+   "title": "Completion of Recovery Certificate No. 7696 of 2024 dated November 27, 2026 issued to S Nagarajan in the matter of Arvind Remedies Ltd.",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/completion-of-recovery-certificate-no-7696-of-2024-dated-november-27-2026-issued-to-s-nagarajan-in-the-matter-of-arvind-remedies-ltd-_105992.html",
+   "date": "2026-11-27",
+   "time": null,
+   "category": "Enforcement",
+   "ref": null,
+   "first_seen": "2026-11-28T20:56:17+00:00"
+  },
+  {
    "id": "91972133128b",
    "source": "NSE",
    "title": "Listing of equity shares of Spectrum Talent Management Limited on Capital Market Segment (Main Board) pursuant to migration from SME Emerge platform",
@@ -843,6 +876,17 @@
    "category": "Futures & Options",
    "ref": "FAOP77656",
    "first_seen": "2026-11-27T13:52:38+00:00"
+  },
+  {
+   "id": "35a8ff8c8274",
+   "source": "SEBI",
+   "title": "Release Order for Recovery Certificate No. 7696 of 2024 against S Nagarajan (PAN – ARHPN2907P) in the matter of Arvind Remedies Limited",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-for-recovery-certificate-no-7696-of-2024-against-s-nagarajan-pan-arhpn2907p-in-the-matter-of-arvind-remedies-limited_105994.html",
+   "date": "2026-11-27",
+   "time": null,
+   "category": "Enforcement",
+   "ref": null,
+   "first_seen": "2026-11-28T20:56:17+00:00"
   },
   {
    "id": "1d001613e825",
