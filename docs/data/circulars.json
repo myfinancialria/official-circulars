@@ -1,20 +1,20 @@
 {
  "site": "myfinancial · Official Circulars",
- "generated_at": "2026-11-28T20:56:17+00:00",
+ "generated_at": "2026-11-29T13:25:14+00:00",
  "sources": {
   "SEBI": {
    "feed": "https://www.sebi.gov.in/sebirss.xml",
    "ok": true,
-   "last_success": "2026-11-28T20:56:17+00:00",
+   "last_success": "2026-11-29T13:25:14+00:00",
    "last_count": 30,
-   "last_new": 2,
+   "last_new": 0,
    "error": null,
    "last_attempt": "2026-11-28T12:59:47+00:00"
   },
   "NSE": {
    "feed": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
    "ok": true,
-   "last_success": "2026-11-28T20:56:17+00:00",
+   "last_success": "2026-11-29T13:25:14+00:00",
    "last_count": 26,
    "last_new": 0,
    "error": null
@@ -22,14 +22,36 @@
   "BSE": {
    "feed": "https://www.bseindia.com/data/xml/notices.xml",
    "ok": true,
-   "last_success": "2026-11-28T20:56:17+00:00",
+   "last_success": "2026-11-29T13:25:14+00:00",
    "last_count": 2,
    "last_new": 2,
    "error": null
   }
  },
- "count": 4599,
+ "count": 4601,
  "items": [
+  {
+   "id": "1570a52de59c",
+   "source": "BSE",
+   "title": "Non-Competitive Bidding for Auction of State Government Securities (SDL) on December 01, 2026",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261129-2/20261129-2.pdf",
+   "date": "2026-11-29",
+   "time": "16:45",
+   "category": "Clearing & Settlement",
+   "ref": "20261129-2",
+   "first_seen": "2026-11-29T13:25:14+00:00"
+  },
+  {
+   "id": "ae32289e5f73",
+   "source": "BSE",
+   "title": "Non-Competitive Bidding Facility for Auction of Treasury Bills (T-Bills) on December 02, 2026",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261129-1/20261129-1.pdf",
+   "date": "2026-11-29",
+   "time": "16:24",
+   "category": "Clearing & Settlement",
+   "ref": "20261129-1",
+   "first_seen": "2026-11-29T13:25:14+00:00"
+  },
   {
    "id": "c9ca91e75e5b",
    "source": "BSE",
