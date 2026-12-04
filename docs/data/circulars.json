@@ -1,35 +1,68 @@
 {
  "site": "myfinancial · Official Circulars",
- "generated_at": "2026-12-03T15:53:01+00:00",
+ "generated_at": "2026-12-04T05:13:49+00:00",
  "sources": {
   "SEBI": {
    "feed": "https://www.sebi.gov.in/sebirss.xml",
    "ok": true,
-   "last_success": "2026-12-03T15:53:01+00:00",
+   "last_success": "2026-12-04T05:13:49+00:00",
    "last_count": 30,
-   "last_new": 14,
+   "last_new": 0,
    "error": null,
    "last_attempt": "2026-11-28T12:59:47+00:00"
   },
   "NSE": {
    "feed": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
    "ok": true,
-   "last_success": "2026-12-03T15:53:01+00:00",
+   "last_success": "2026-12-04T05:13:49+00:00",
    "last_count": 27,
-   "last_new": 27,
+   "last_new": 0,
    "error": null
   },
   "BSE": {
    "feed": "https://www.bseindia.com/data/xml/notices.xml",
    "ok": true,
-   "last_success": "2026-12-03T15:53:01+00:00",
-   "last_count": 38,
-   "last_new": 38,
+   "last_success": "2026-12-04T05:13:49+00:00",
+   "last_count": 41,
+   "last_new": 3,
    "error": null
   }
  },
- "count": 4915,
+ "count": 4918,
  "items": [
+  {
+   "id": "3b71d0bbd643",
+   "source": "BSE",
+   "title": "Daily Bulletin",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261203-41/20261203-41.pdf",
+   "date": "2026-12-03",
+   "time": "22:59",
+   "category": "Notice",
+   "ref": "20261203-41",
+   "first_seen": "2026-12-04T05:13:49+00:00"
+  },
+  {
+   "id": "6ef2b4fb4a10",
+   "source": "BSE",
+   "title": "Part Redemption of Debentures of Companies",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261203-40/20261203-40.pdf",
+   "date": "2026-12-03",
+   "time": "22:53",
+   "category": "Debt",
+   "ref": "20261203-40",
+   "first_seen": "2026-12-04T05:13:49+00:00"
+  },
+  {
+   "id": "bee3024fb2a8",
+   "source": "BSE",
+   "title": "Public Issue of INTEGRIS MEDTECH LIMITED Allocation to Anchor Investors",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261203-39/20261203-39.pdf",
+   "date": "2026-12-03",
+   "time": "22:18",
+   "category": "Listing",
+   "ref": "20261203-39",
+   "first_seen": "2026-12-04T05:13:49+00:00"
+  },
   {
    "id": "629b2c490eb6",
    "source": "BSE",
