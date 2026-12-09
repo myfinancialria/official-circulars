@@ -1,35 +1,101 @@
 {
  "site": "myfinancial · Official Circulars",
- "generated_at": "2026-12-08T15:30:16+00:00",
+ "generated_at": "2026-12-09T00:06:55+00:00",
  "sources": {
   "SEBI": {
    "feed": "https://www.sebi.gov.in/sebirss.xml",
    "ok": true,
-   "last_success": "2026-12-08T15:30:16+00:00",
+   "last_success": "2026-12-09T00:06:55+00:00",
    "last_count": 30,
-   "last_new": 3,
+   "last_new": 2,
    "error": null,
    "last_attempt": "2026-11-28T12:59:47+00:00"
   },
   "NSE": {
    "feed": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
    "ok": true,
-   "last_success": "2026-12-08T15:30:16+00:00",
+   "last_success": "2026-12-09T00:06:55+00:00",
    "last_count": 25,
-   "last_new": 25,
+   "last_new": 0,
    "error": null
   },
   "BSE": {
    "feed": "https://www.bseindia.com/data/xml/notices.xml",
    "ok": true,
-   "last_success": "2026-12-08T15:30:16+00:00",
-   "last_count": 37,
-   "last_new": 37,
+   "last_success": "2026-12-09T00:06:55+00:00",
+   "last_count": 43,
+   "last_new": 6,
    "error": null
   }
  },
- "count": 5158,
+ "count": 5166,
  "items": [
+  {
+   "id": "53bc48639178",
+   "source": "BSE",
+   "title": "Amalgamation of HINDWARE HOME INNOVATION LIMITED",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261208-43/20261208-43.pdf",
+   "date": "2026-12-08",
+   "time": "23:32",
+   "category": "Listing",
+   "ref": "20261208-43",
+   "first_seen": "2026-12-09T00:06:55+00:00"
+  },
+  {
+   "id": "ebb207c265d8",
+   "source": "BSE",
+   "title": "Rights Issue of OMEGA AG-SEEDS (PUNJAB) LTD. (Scrip Code- 519479)",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261208-41/20261208-41.pdf",
+   "date": "2026-12-08",
+   "time": "22:45",
+   "category": "Listing",
+   "ref": "20261208-41",
+   "first_seen": "2026-12-09T00:06:55+00:00"
+  },
+  {
+   "id": "471844150f30",
+   "source": "BSE",
+   "title": "Daily Bulletin",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261208-42/20261208-42.pdf",
+   "date": "2026-12-08",
+   "time": "22:45",
+   "category": "Notice",
+   "ref": "20261208-42",
+   "first_seen": "2026-12-09T00:06:55+00:00"
+  },
+  {
+   "id": "37c94e517086",
+   "source": "BSE",
+   "title": "Tender Offer (Buyback) of Equity Shares of ALLDIGI TECH LIMITED (Scrip Code- 532633)",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261208-40/20261208-40.pdf",
+   "date": "2026-12-08",
+   "time": "22:43",
+   "category": "Corporate Action",
+   "ref": "20261208-40",
+   "first_seen": "2026-12-09T00:06:55+00:00"
+  },
+  {
+   "id": "c49da51cb234",
+   "source": "BSE",
+   "title": "Part Redemption of Debentures and Bonds of Companies",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261208-39/20261208-39.pdf",
+   "date": "2026-12-08",
+   "time": "22:41",
+   "category": "Debt",
+   "ref": "20261208-39",
+   "first_seen": "2026-12-09T00:06:55+00:00"
+  },
+  {
+   "id": "5cbcab66b045",
+   "source": "BSE",
+   "title": "Suspension of Trading in Debentures/PTCs and Bonds of Companies",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261208-38/20261208-38.pdf",
+   "date": "2026-12-08",
+   "time": "22:40",
+   "category": "Debt",
+   "ref": "20261208-38",
+   "first_seen": "2026-12-09T00:06:55+00:00"
+  },
   {
    "id": "d99ee82eaa11",
    "source": "BSE",
@@ -548,6 +614,17 @@
    "first_seen": "2026-12-08T15:30:16+00:00"
   },
   {
+   "id": "bc66917a54c7",
+   "source": "SEBI",
+   "title": "SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert",
+   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html",
+   "date": "2026-12-08",
+   "time": null,
+   "category": "Press Release",
+   "ref": null,
+   "first_seen": "2026-12-09T00:06:55+00:00"
+  },
+  {
    "id": "b7f8bdf12f7b",
    "source": "NSE",
    "title": "Listing of Equity Shares of Monomark Engineering (India) Limited (IPO)",
@@ -678,6 +755,17 @@
    "category": "Surveillance",
    "ref": "SURV77826",
    "first_seen": "2026-12-08T15:30:16+00:00"
+  },
+  {
+   "id": "1ed52737a0ff",
+   "source": "SEBI",
+   "title": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
+   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html",
+   "date": "2026-12-08",
+   "time": null,
+   "category": "Press Release",
+   "ref": null,
+   "first_seen": "2026-12-09T00:06:55+00:00"
   },
   {
    "id": "19c47486449a",
