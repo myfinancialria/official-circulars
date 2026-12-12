@@ -1,11 +1,11 @@
 {
  "site": "myfinancial · Official Circulars",
- "generated_at": "2026-12-12T06:33:54+00:00",
+ "generated_at": "2026-12-12T19:40:24+00:00",
  "sources": {
   "SEBI": {
    "feed": "https://www.sebi.gov.in/sebirss.xml",
    "ok": true,
-   "last_success": "2026-12-12T06:33:54+00:00",
+   "last_success": "2026-12-12T19:40:24+00:00",
    "last_count": 30,
    "last_new": 0,
    "error": null,
@@ -14,7 +14,7 @@
   "NSE": {
    "feed": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
    "ok": true,
-   "last_success": "2026-12-12T06:33:54+00:00",
+   "last_success": "2026-12-12T19:40:24+00:00",
    "last_count": 35,
    "last_new": 0,
    "error": null
@@ -22,14 +22,25 @@
   "BSE": {
    "feed": "https://www.bseindia.com/data/xml/notices.xml",
    "ok": true,
-   "last_success": "2026-12-12T06:33:54+00:00",
-   "last_count": 49,
-   "last_new": 0,
+   "last_success": "2026-12-12T19:40:24+00:00",
+   "last_count": 1,
+   "last_new": 1,
    "error": null
   }
  },
- "count": 5442,
+ "count": 5443,
  "items": [
+  {
+   "id": "8f3e83c2c3ac",
+   "source": "BSE",
+   "title": "Offer to Buy – Acquisition Window (Buyback) for BLUECHIP TEX INDUSTRIES LTD – Live Activities Schedule",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261212-1/20261212-1.pdf",
+   "date": "2026-12-12",
+   "time": "18:19",
+   "category": "Corporate Action",
+   "ref": "20261212-1",
+   "first_seen": "2026-12-12T19:40:24+00:00"
+  },
   {
    "id": "0fcf06d0b749",
    "source": "BSE",
