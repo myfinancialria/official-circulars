@@ -1,35 +1,200 @@
 {
  "site": "myfinancial · Official Circulars",
- "generated_at": "2026-12-14T20:54:58+00:00",
+ "generated_at": "2026-12-15T10:49:56+00:00",
  "sources": {
   "SEBI": {
    "feed": "https://www.sebi.gov.in/sebirss.xml",
    "ok": true,
-   "last_success": "2026-12-14T20:54:58+00:00",
+   "last_success": "2026-12-15T10:49:56+00:00",
    "last_count": 30,
-   "last_new": 4,
+   "last_new": 0,
    "error": null,
    "last_attempt": "2026-11-28T12:59:47+00:00"
   },
   "NSE": {
    "feed": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
    "ok": true,
-   "last_success": "2026-12-14T20:54:58+00:00",
-   "last_count": 25,
-   "last_new": 25,
+   "last_success": "2026-12-15T10:49:56+00:00",
+   "last_count": 3,
+   "last_new": 3,
    "error": null
   },
   "BSE": {
    "feed": "https://www.bseindia.com/data/xml/notices.xml",
    "ok": true,
-   "last_success": "2026-12-14T20:54:58+00:00",
-   "last_count": 56,
-   "last_new": 52,
+   "last_success": "2026-12-15T10:49:56+00:00",
+   "last_count": 12,
+   "last_new": 12,
    "error": null
   }
  },
- "count": 5528,
+ "count": 5543,
  "items": [
+  {
+   "id": "b0d3fe16929b",
+   "source": "BSE",
+   "title": "Change in the Group of Equity Shares of Mother Agri Food Limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261215-12/20261215-12.pdf",
+   "date": "2026-12-15",
+   "time": "14:19",
+   "category": "Notice",
+   "ref": "20261215-12",
+   "first_seen": "2026-12-15T10:49:56+00:00"
+  },
+  {
+   "id": "eea63d901920",
+   "source": "BSE",
+   "title": "Change in the group of equity shares of MEHTA HITECH INDUSTRIES LIMITED",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261215-11/20261215-11.pdf",
+   "date": "2026-12-15",
+   "time": "14:18",
+   "category": "Notice",
+   "ref": "20261215-11",
+   "first_seen": "2026-12-15T10:49:56+00:00"
+  },
+  {
+   "id": "97fd01b1e956",
+   "source": "BSE",
+   "title": "Suspension of Trading in Commercial Paper",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261215-10/20261215-10.pdf",
+   "date": "2026-12-15",
+   "time": "14:10",
+   "category": "Debt",
+   "ref": "20261215-10",
+   "first_seen": "2026-12-15T10:49:56+00:00"
+  },
+  {
+   "id": "721f604f45ab",
+   "source": "BSE",
+   "title": "Suspension of Trading in PTCs of FRIEZA 06 2025.",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261215-9/20261215-9.pdf",
+   "date": "2026-12-15",
+   "time": "14:09",
+   "category": "Trading",
+   "ref": "20261215-9",
+   "first_seen": "2026-12-15T10:49:56+00:00"
+  },
+  {
+   "id": "5fff2ed9cf83",
+   "source": "BSE",
+   "title": "Demat Auction 776",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261215-8/20261215-8.pdf",
+   "date": "2026-12-15",
+   "time": "13:43",
+   "category": "Clearing & Settlement",
+   "ref": "20261215-8",
+   "first_seen": "2026-12-15T10:49:56+00:00"
+  },
+  {
+   "id": "a0b4cd16c39e",
+   "source": "BSE",
+   "title": "Part Redemption of Debentures and Bonds of Companies",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261215-7/20261215-7.pdf",
+   "date": "2026-12-15",
+   "time": "13:35",
+   "category": "Debt",
+   "ref": "20261215-7",
+   "first_seen": "2026-12-15T10:49:56+00:00"
+  },
+  {
+   "id": "a2d4e3b0bce7",
+   "source": "BSE",
+   "title": "Suspension of Trading in Debentures of Aptus Value Housing Finance India Limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261215-6/20261215-6.pdf",
+   "date": "2026-12-15",
+   "time": "13:29",
+   "category": "Debt",
+   "ref": "20261215-6",
+   "first_seen": "2026-12-15T10:49:56+00:00"
+  },
+  {
+   "id": "8ce358544c50",
+   "source": "BSE",
+   "title": "No Dealings in Partly Paid Equity Shares of Shraddha Prime Projects Limited(Scrip Code- 890245)",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261215-5/20261215-5.pdf",
+   "date": "2026-12-15",
+   "time": "13:28",
+   "category": "Notice",
+   "ref": "20261215-5",
+   "first_seen": "2026-12-15T10:49:56+00:00"
+  },
+  {
+   "id": "e28c380a30ff",
+   "source": "BSE",
+   "title": "Application for surrender of Membership - Shrikant G. Mantri (Member no. 738)",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261215-4/20261215-4.pdf",
+   "date": "2026-12-15",
+   "time": "12:44",
+   "category": "Membership",
+   "ref": "20261215-4",
+   "first_seen": "2026-12-15T10:49:56+00:00"
+  },
+  {
+   "id": "84d16991d3cd",
+   "source": "BSE",
+   "title": "Opening of Offer to Buy – Acquisition Window (Takeover) of NIKS TECHNOLOGY LIMITED",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261215-3/20261215-3.pdf",
+   "date": "2026-12-15",
+   "time": "12:39",
+   "category": "Notice",
+   "ref": "20261215-3",
+   "first_seen": "2026-12-15T10:49:56+00:00"
+  },
+  {
+   "id": "7c4caabf9270",
+   "source": "BSE",
+   "title": "Voluntary Closure of Business – DIMENSIONAL SECURITIES PVT. LTD.",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261215-2/20261215-2.pdf",
+   "date": "2026-12-15",
+   "time": "10:53",
+   "category": "Notice",
+   "ref": "20261215-2",
+   "first_seen": "2026-12-15T10:49:56+00:00"
+  },
+  {
+   "id": "bdefdc520ca1",
+   "source": "BSE",
+   "title": "Non-Competitive Bidding for Auction of GoI dated Securities (G-secs) on December 18, 2026",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261215-1/20261215-1.pdf",
+   "date": "2026-12-15",
+   "time": "08:36",
+   "category": "Clearing & Settlement",
+   "ref": "20261215-1",
+   "first_seen": "2026-12-15T10:49:56+00:00"
+  },
+  {
+   "id": "c111c7fab0d4",
+   "source": "NSE",
+   "title": "Listing of Equity Shares of Veritas Finance Limited (IPO)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML77966.pdf",
+   "date": "2026-12-15",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML77966",
+   "first_seen": "2026-12-15T10:49:56+00:00"
+  },
+  {
+   "id": "afeaeb0575b7",
+   "source": "NSE",
+   "title": "Listing of privately placed securities on capital market segment",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML77971.pdf",
+   "date": "2026-12-15",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML77971",
+   "first_seen": "2026-12-15T10:49:56+00:00"
+  },
+  {
+   "id": "41b6ba9c3e6d",
+   "source": "NSE",
+   "title": "Review of Volatility Scan Range (VSR) for Option Contracts in Commodity Derivatives Segment",
+   "url": "https://nsearchives.nseindia.com/content/circulars/COM77964.pdf",
+   "date": "2026-12-15",
+   "time": null,
+   "category": "Commodity Derivatives",
+   "ref": "COM77964",
+   "first_seen": "2026-12-15T10:49:56+00:00"
+  },
   {
    "id": "7c93a4fb48c2",
    "source": "BSE",
