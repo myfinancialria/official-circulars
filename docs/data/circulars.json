@@ -1,35 +1,563 @@
 {
  "site": "myfinancial · Official Circulars",
- "generated_at": "2026-12-17T10:58:11+00:00",
+ "generated_at": "2026-12-17T18:27:30+00:00",
  "sources": {
   "SEBI": {
    "feed": "https://www.sebi.gov.in/sebirss.xml",
    "ok": true,
-   "last_success": "2026-12-17T10:58:11+00:00",
+   "last_success": "2026-12-17T18:27:30+00:00",
    "last_count": 30,
-   "last_new": 0,
+   "last_new": 14,
    "error": null,
    "last_attempt": "2026-11-28T12:59:47+00:00"
   },
   "NSE": {
    "feed": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
    "ok": true,
-   "last_success": "2026-12-17T10:58:11+00:00",
-   "last_count": 3,
-   "last_new": 3,
+   "last_success": "2026-12-17T18:27:30+00:00",
+   "last_count": 27,
+   "last_new": 24,
    "error": null
   },
   "BSE": {
    "feed": "https://www.bseindia.com/data/xml/notices.xml",
    "ok": true,
-   "last_success": "2026-12-17T10:58:11+00:00",
-   "last_count": 10,
-   "last_new": 10,
+   "last_success": "2026-12-17T18:27:30+00:00",
+   "last_count": 58,
+   "last_new": 48,
    "error": null
   }
  },
- "count": 5705,
+ "count": 5791,
  "items": [
+  {
+   "id": "bb57f218d12c",
+   "source": "BSE",
+   "title": "Update on ANJALI LABTECH LIMITED IPO",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-58/20261217-58.pdf",
+   "date": "2026-12-17",
+   "time": "23:13",
+   "category": "Listing",
+   "ref": "20261217-58",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "ac4602dda88a",
+   "source": "BSE",
+   "title": "Sub-Division and Bonus Issue of Equity Shares of BOSCH LTD (Scrip Code: 500530).",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-57/20261217-57.pdf",
+   "date": "2026-12-17",
+   "time": "22:47",
+   "category": "Listing",
+   "ref": "20261217-57",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "bb8b4a8d7a98",
+   "source": "BSE",
+   "title": "Daily Bulletin",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-56/20261217-56.pdf",
+   "date": "2026-12-17",
+   "time": "22:34",
+   "category": "Notice",
+   "ref": "20261217-56",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "1d84776568e0",
+   "source": "BSE",
+   "title": "Public issue of ANJALI LABTECH LIMITED- Allocation to Anchor Investor",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-55/20261217-55.pdf",
+   "date": "2026-12-17",
+   "time": "21:25",
+   "category": "Listing",
+   "ref": "20261217-55",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "bdb822dc98f7",
+   "source": "BSE",
+   "title": "SME IPO - Draft Offer Document",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-54/20261217-54.pdf",
+   "date": "2026-12-17",
+   "time": "21:17",
+   "category": "Listing",
+   "ref": "20261217-54",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "1bfe485b1f86",
+   "source": "BSE",
+   "title": "Public Issue of NDR INVIT TRUST - Allocation to Anchor Investors",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-53/20261217-53.pdf",
+   "date": "2026-12-17",
+   "time": "20:42",
+   "category": "Listing",
+   "ref": "20261217-53",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "eda7e0cd908c",
+   "source": "BSE",
+   "title": "Listing of Equity Shares of Oravel Stays Limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-52/20261217-52.pdf",
+   "date": "2026-12-17",
+   "time": "20:36",
+   "category": "Listing",
+   "ref": "20261217-52",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "96ed6c74957c",
+   "source": "BSE",
+   "title": "Introduction of Upgraded Trading System APIs - Update",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-51/",
+   "date": "2026-12-17",
+   "time": "20:30",
+   "category": "Trading",
+   "ref": "20261217-51",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "4ea937ef3653",
+   "source": "BSE",
+   "title": "Adjustment of Futures and Options contracts in the security Gail (India) Ltd in Equity Derivative Segment",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-50/20261217-50.pdf",
+   "date": "2026-12-17",
+   "time": "20:06",
+   "category": "Derivatives",
+   "ref": "20261217-50",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "0ef6220b15d7",
+   "source": "BSE",
+   "title": "Public issue of APAR ADVERTISERS LIMITED- Allocation to Anchor Investor",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-49/20261217-49.pdf",
+   "date": "2026-12-17",
+   "time": "19:57",
+   "category": "Listing",
+   "ref": "20261217-49",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "c797c62b58f4",
+   "source": "BSE",
+   "title": "Listing of Equity Shares of Atomberg Technologies Limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-48/20261217-48.pdf",
+   "date": "2026-12-17",
+   "time": "19:54",
+   "category": "Listing",
+   "ref": "20261217-48",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "eb9717558b7a",
+   "source": "BSE",
+   "title": "Launch of New Fund Offer (NFO) of BANDHAN Mutual Fund on BSE StAR MF Platform",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-47/20261217-47.pdf",
+   "date": "2026-12-17",
+   "time": "19:28",
+   "category": "Mutual Funds",
+   "ref": "20261217-47",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "17a37c8cae16",
+   "source": "BSE",
+   "title": "Merger of ITI Mutual Fund scheme on BSE StAR MF Platform",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-46/20261217-46.pdf",
+   "date": "2026-12-17",
+   "time": "19:28",
+   "category": "Mutual Funds",
+   "ref": "20261217-46",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "c80c6a52f1b8",
+   "source": "BSE",
+   "title": "Graded Surveillance Measure (GSM) - List of securities moving into their respective GSM Stages",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-44/20261217-44.pdf",
+   "date": "2026-12-17",
+   "time": "19:25",
+   "category": "Surveillance",
+   "ref": "20261217-44",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "c24b5e96b434",
+   "source": "BSE",
+   "title": "CHANGES IN PRICE BAND",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-42/20261217-42.pdf",
+   "date": "2026-12-17",
+   "time": "19:25",
+   "category": "Surveillance",
+   "ref": "20261217-42",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "4e1cbf983f72",
+   "source": "BSE",
+   "title": "Applicability of Long Term Additional Surveillance Measure (LT-ASM)",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-41/20261217-41.pdf",
+   "date": "2026-12-17",
+   "time": "19:25",
+   "category": "Surveillance",
+   "ref": "20261217-41",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "40c131b0b57f",
+   "source": "BSE",
+   "title": "Applicability of Short Term Additional Surveillance Measure (ST-ASM)",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-43/20261217-43.pdf",
+   "date": "2026-12-17",
+   "time": "19:25",
+   "category": "Surveillance",
+   "ref": "20261217-43",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "37769844d323",
+   "source": "BSE",
+   "title": "Measure in respect of companies with high Promoter as well as non- Promoter ‘Encumbrance’ as per Reg. 28(3) of SEBI (SAST) Regulation 2011.",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-45/20261217-45.pdf",
+   "date": "2026-12-17",
+   "time": "19:25",
+   "category": "Notice",
+   "ref": "20261217-45",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "333f17a0df55",
+   "source": "BSE",
+   "title": "Enhanced Surveillance Measure (ESM)",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-40/20261217-40.pdf",
+   "date": "2026-12-17",
+   "time": "19:25",
+   "category": "Surveillance",
+   "ref": "20261217-40",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "49d629d2a3fc",
+   "source": "BSE",
+   "title": "Launch of ETF NFO of MIRAE ASSET NIFTY NBFC ETF on BSE StAR MF Platform",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-39/20261217-39.pdf",
+   "date": "2026-12-17",
+   "time": "19:15",
+   "category": "Mutual Funds",
+   "ref": "20261217-39",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "8fc0c2f3657b",
+   "source": "BSE",
+   "title": "Guidelines in pursuance of amendment to SEBI KYC (Know Your Client) Registration Agency (KRA) Regulations, 2011",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-38/20261217-38.pdf",
+   "date": "2026-12-17",
+   "time": "19:12",
+   "category": "Compliance",
+   "ref": "20261217-38",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "deecc31ab2cc",
+   "source": "BSE",
+   "title": "Non-Business Day for Certain Schemes of ICICI Prudential Mutual Fund",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-37/20261217-37.pdf",
+   "date": "2026-12-17",
+   "time": "19:10",
+   "category": "Mutual Funds",
+   "ref": "20261217-37",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "fe8686e396f2",
+   "source": "BSE",
+   "title": "Availability of QUANT DIVERSIFIED EQUITY ALL CAP ACTIVE FOF for ongoing transactions on BSE StAR MF Platform",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-36/20261217-36.pdf",
+   "date": "2026-12-17",
+   "time": "19:09",
+   "category": "Mutual Funds",
+   "ref": "20261217-36",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "938f67a5aa32",
+   "source": "BSE",
+   "title": "Availability of BARODA BNP PARIBAS BALANCED HYBRID FUND for ongoing transactions on BSE StAR MF Platform",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-35/20261217-35.pdf",
+   "date": "2026-12-17",
+   "time": "19:09",
+   "category": "Mutual Funds",
+   "ref": "20261217-35",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "3558fb29683d",
+   "source": "BSE",
+   "title": "Mock Trading on Saturday, December 19, 2026, for Upgraded Currency Derivatives segment",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-34/20261217-34.pdf",
+   "date": "2026-12-17",
+   "time": "19:07",
+   "category": "Derivatives",
+   "ref": "20261217-34",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "2a4750548845",
+   "source": "BSE",
+   "title": "Additions to the BSE IPO Index",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-33/20261217-33.pdf",
+   "date": "2026-12-17",
+   "time": "18:31",
+   "category": "Listing",
+   "ref": "20261217-33",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "11e1fb8a4e7c",
+   "source": "BSE",
+   "title": "Update regarding debt securities of Fortis Healthcare Limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-32/20261217-32.pdf",
+   "date": "2026-12-17",
+   "time": "18:16",
+   "category": "Debt",
+   "ref": "20261217-32",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "9b36519f6ebc",
+   "source": "BSE",
+   "title": "Implementation of Section 51A of UAPA, 1967: Security Council ISIL (Da’esh) and Al-Qaida Sanctions Committee Amends Thirteen Entries on Its Sanctions List",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-30/20261217-30.pdf",
+   "date": "2026-12-17",
+   "time": "18:15",
+   "category": "Notice",
+   "ref": "20261217-30",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "827c472086d3",
+   "source": "BSE",
+   "title": "Listing of Equity Shares of GOVINDAH NUTRITION LIMITED",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-31/20261217-31.pdf",
+   "date": "2026-12-17",
+   "time": "18:15",
+   "category": "Listing",
+   "ref": "20261217-31",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "5f9666687d10",
+   "source": "BSE",
+   "title": "SME IPO - Draft Offer Document",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-29/20261217-29.pdf",
+   "date": "2026-12-17",
+   "time": "18:06",
+   "category": "Listing",
+   "ref": "20261217-29",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "8f1354b68eff",
+   "source": "BSE",
+   "title": "Listing of New Securities of iStreet Network Limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-28/20261217-28.pdf",
+   "date": "2026-12-17",
+   "time": "18:00",
+   "category": "Listing",
+   "ref": "20261217-28",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "b97633c006af",
+   "source": "BSE",
+   "title": "Part Redemption of Debentures of Magnite Developers Pvt Ltd (Scrip Code: 974290)",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-27/20261217-27.pdf",
+   "date": "2026-12-17",
+   "time": "17:53",
+   "category": "Debt",
+   "ref": "20261217-27",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "782036c09c67",
+   "source": "BSE",
+   "title": "Listing of New Securities of SHARIKA ENTERPRISES LIMITED",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-26/20261217-26.pdf",
+   "date": "2026-12-17",
+   "time": "17:53",
+   "category": "Listing",
+   "ref": "20261217-26",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "bbb0ced3f255",
+   "source": "BSE",
+   "title": "Clarification Received from the Companies",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-25/20261217-25.pdf",
+   "date": "2026-12-17",
+   "time": "17:51",
+   "category": "Notice",
+   "ref": "20261217-25",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "667c6037d14f",
+   "source": "BSE",
+   "title": "No Dealings in Partly Paid Equity Shares of Century Extrusions Ltd.(Scrip Code- 890241)",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-24/20261217-24.pdf",
+   "date": "2026-12-17",
+   "time": "17:50",
+   "category": "Notice",
+   "ref": "20261217-24",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "de9c29324cfb",
+   "source": "BSE",
+   "title": "Revision in Trading Member Level Throttle Limit / Messages Per Second (MPS) in the Equity Derivatives Segment",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-23/20261217-23.pdf",
+   "date": "2026-12-17",
+   "time": "17:47",
+   "category": "Derivatives",
+   "ref": "20261217-23",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "c76fbc17e6b4",
+   "source": "BSE",
+   "title": "Revision in Transaction Charges in Equity Segment",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-21/20261217-21.pdf",
+   "date": "2026-12-17",
+   "time": "17:46",
+   "category": "Notice",
+   "ref": "20261217-21",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "4cb2b40da034",
+   "source": "BSE",
+   "title": "Revision in Transaction Charges in Equity Derivatives Segment",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-22/20261217-22.pdf",
+   "date": "2026-12-17",
+   "time": "17:46",
+   "category": "Derivatives",
+   "ref": "20261217-22",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "9dbe4f0e7626",
+   "source": "BSE",
+   "title": "Listing of new Securities of Refex Renewables & Infrastructure Limited.",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-20/20261217-20.pdf",
+   "date": "2026-12-17",
+   "time": "17:45",
+   "category": "Listing",
+   "ref": "20261217-20",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "8b779b3fbc8f",
+   "source": "BSE",
+   "title": "Listing of new Securities of STRING METAVERSE LIMITED.",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-19/20261217-19.pdf",
+   "date": "2026-12-17",
+   "time": "17:42",
+   "category": "Listing",
+   "ref": "20261217-19",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "242324c71a4b",
+   "source": "BSE",
+   "title": "Listing of new securities of Lloyds Engineering Works Limited.",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-18/20261217-18.pdf",
+   "date": "2026-12-17",
+   "time": "17:42",
+   "category": "Listing",
+   "ref": "20261217-18",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "f50fafab1870",
+   "source": "BSE",
+   "title": "Listing of New Securities of Nazara Technologies Limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-17/20261217-17.pdf",
+   "date": "2026-12-17",
+   "time": "17:40",
+   "category": "Listing",
+   "ref": "20261217-17",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "00d3f936c6e3",
+   "source": "BSE",
+   "title": "Listing of Securities new Ujjivan Small Finance Bank Limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-16/20261217-16.pdf",
+   "date": "2026-12-17",
+   "time": "17:40",
+   "category": "Listing",
+   "ref": "20261217-16",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "edf2ce681944",
+   "source": "BSE",
+   "title": "Listing of new securities of Paisalo Digital Limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-15/20261217-15.pdf",
+   "date": "2026-12-17",
+   "time": "17:26",
+   "category": "Listing",
+   "ref": "20261217-15",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "79271477a872",
+   "source": "BSE",
+   "title": "Listing of New Securities of Kross Limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-14/20261217-14.pdf",
+   "date": "2026-12-17",
+   "time": "17:25",
+   "category": "Listing",
+   "ref": "20261217-14",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "713eebefc819",
+   "source": "BSE",
+   "title": "Listing of new Treasury Bills (T-Bills)",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-13/20261217-13.pdf",
+   "date": "2026-12-17",
+   "time": "17:04",
+   "category": "Listing",
+   "ref": "20261217-13",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "d0e61ecc2d66",
+   "source": "BSE",
+   "title": "Listing of further securities issued by the companies under ESOP / ESOS",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-12/20261217-12.pdf",
+   "date": "2026-12-17",
+   "time": "16:51",
+   "category": "Listing",
+   "ref": "20261217-12",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "44fef8b6c8f3",
+   "source": "BSE",
+   "title": "Listing of New Securities of Caprihans India Ltd.",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-11/20261217-11.pdf",
+   "date": "2026-12-17",
+   "time": "16:35",
+   "category": "Listing",
+   "ref": "20261217-11",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
   {
    "id": "8e163523f45f",
    "source": "BSE",
@@ -141,6 +669,72 @@
    "first_seen": "2026-12-17T10:58:11+00:00"
   },
   {
+   "id": "ff6450651636",
+   "source": "NSE",
+   "title": "Listing of further issues of securities",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78048.pdf",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78048",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "f833dd69dc76",
+   "source": "SEBI",
+   "title": "General Remittance Order dated December 17, 2026 against Sunitadevi Niranjan Agarwal (PAN: ADRPS3295H) in the matter of Kalahridhaan Trendz Limited under RC No. 9311 of 2026",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-17-2026-against-sunitadevi-niranjan-agarwal-pan-adrps3295h-in-the-matter-of-kalahridhaan-trendz-limited-under-rc-no-9311-of-2026_106320.html",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Enforcement",
+   "ref": null,
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "ed35d6a7a550",
+   "source": "NSE",
+   "title": "Launch of Mirae Asset Nifty NBFC ETF Hybrid NFO on NSE MF Invest Platform",
+   "url": "https://nsearchives.nseindia.com/content/circulars/NMF78042.pdf",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Mutual Funds",
+   "ref": "NMF78042",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "e77946c8523f",
+   "source": "NSE",
+   "title": "Listing of Equity Shares of Oravel Stays Limited (IPO)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78047.zip",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78047",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "e61207b49e52",
+   "source": "NSE",
+   "title": "Measure in respect of companies with high Promoter as well as non - Promoter 'Encumbrance' as per Reg. 28(3) of SEBI (SAST) Regulation 2011.",
+   "url": "https://nsearchives.nseindia.com/content/circulars/SURV78035.zip",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Surveillance",
+   "ref": "SURV78035",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "de8743c66631",
+   "source": "NSE",
+   "title": "Guidelines in pursuance of amendment to SEBI KYC (Know Your Client) Registration Agency (KRA) Regulations, 2011",
+   "url": "https://nsearchives.nseindia.com/content/circulars/ISC78046.pdf",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "ISC",
+   "ref": "ISC78046",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
    "id": "d2a1e642ec96",
    "source": "NSE",
    "title": "Settlement Calendar for Delisting Offer under Tender Offer scheme by Consolidated Finvest & Holdings Limited.",
@@ -150,6 +744,193 @@
    "category": "Clearing & Settlement",
    "ref": "CMPT78014",
    "first_seen": "2026-12-17T10:58:11+00:00"
+  },
+  {
+   "id": "bb540075db24",
+   "source": "NSE",
+   "title": "Listing of privately placed securities on the debt market segment of the Exchange",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78041.pdf",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78041",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "bac0f3754b3e",
+   "source": "NSE",
+   "title": "Launch of Bandhan Fixed Maturity Plan (FMP) - Series 222 (77 Days)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/NMF78023.pdf",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Mutual Funds",
+   "ref": "NMF78023",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "b99c6e04a500",
+   "source": "NSE",
+   "title": "Suspension of trading in Non-Convertible Securities (Privately Placed)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78031.pdf",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78031",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "b7b7bf28f386",
+   "source": "NSE",
+   "title": "Merger of certain schemes of Kotak Mutual Fund on NSE MF Invest Platform",
+   "url": "https://nsearchives.nseindia.com/content/circulars/NMF78043.zip",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Mutual Funds",
+   "ref": "NMF78043",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "ae7c090f2836",
+   "source": "NSE",
+   "title": "Suspension of partly paid-up equity shares of Century Extrusions Limited",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78026.pdf",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78026",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "abcc9d8baa19",
+   "source": "NSE",
+   "title": "Applicability of Additional Surveillance Measure (ASM)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/SURV78033.zip",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Surveillance",
+   "ref": "SURV78033",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "a8db9153054b",
+   "source": "NSE",
+   "title": "Availability of Baroda BNP Paribas Balanced Hybrid Fund on NSE MF Invest Platform",
+   "url": "https://nsearchives.nseindia.com/content/circulars/NMF78024.pdf",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Mutual Funds",
+   "ref": "NMF78024",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "a21e197d0d66",
+   "source": "SEBI",
+   "title": "Appeal No. 7189 of 2026 filed by Ajay Singh",
+   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7189-of-2026-filed-by-ajay-singh_106348.html",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Order",
+   "ref": null,
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "97ed0b879921",
+   "source": "NSE",
+   "title": "Listing of Equity Shares of Atomberg Technologies Limited (IPO)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78044.zip",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78044",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "8dba22345e70",
+   "source": "NSE",
+   "title": "Applicability of Short-Term Additional Surveillance Measure (ST-ASM)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/SURV78034.zip",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Surveillance",
+   "ref": "SURV78034",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "8d135060a64e",
+   "source": "NSE",
+   "title": "Listing of further issues of securities",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78045.pdf",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78045",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "8302cdbde6ad",
+   "source": "SEBI",
+   "title": "Appeal No. 7187 of 2026 filed by Akshay Naresh Sikchi",
+   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7187-of-2026-filed-by-akshay-naresh-sikchi_106346.html",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Order",
+   "ref": null,
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "775fd910a9bc",
+   "source": "SEBI",
+   "title": "General Remittance dated 17.12.2026 against Pratik Rameshchandra Shah (PAN:ALWPS7673Q) [Defaulter] in the matter of Platinum Corporations Ltd. under Recovery Certificate No. 582 of 2015",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-17-12-2026-against-pratik-rameshchandra-shah-pan-alwps7673q-defaulter-in-the-matter-of-platinum-corporations-ltd-under-recovery-certificate-no-582-of-2015_106337.html",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Enforcement",
+   "ref": null,
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "66ed0e1e4845",
+   "source": "SEBI",
+   "title": "Appeal No. 7188 of 2026 filed by Hemant Chhajer",
+   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7188-of-2026-filed-by-hemant-chhajer_106347.html",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Order",
+   "ref": null,
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "669170341a2b",
+   "source": "NSE",
+   "title": "Applicability of Enhanced Surveillance Measure (ESM)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/SURV78032.zip",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Surveillance",
+   "ref": "SURV78032",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "5ec36c2654d3",
+   "source": "NSE",
+   "title": "Listing of Equity Shares of Atomberg Technologies Limited (IPO)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78029.pdf",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78029",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "5e29277764aa",
+   "source": "SEBI",
+   "title": "General Remittance Order dated December 17, 2026 against Aditya N Agarwal (PAN: AKTPA4024B) in the matter of Kalahridhaan Trendz Limited under RC No. 9310 of 2026",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-17-2026-against-aditya-n-agarwal-pan-aktpa4024b-in-the-matter-of-kalahridhaan-trendz-limited-under-rc-no-9310-of-2026_106318.html",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Enforcement",
+   "ref": null,
+   "first_seen": "2026-12-17T18:27:30+00:00"
   },
   {
    "id": "595ddf850c5c",
@@ -163,6 +944,50 @@
    "first_seen": "2026-12-17T10:58:11+00:00"
   },
   {
+   "id": "55739c8be8df",
+   "source": "NSE",
+   "title": "Listing of Equity Shares of Oravel Stays Limited (IPO)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78027.pdf",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78027",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "486253934d2c",
+   "source": "NSE",
+   "title": "Change in scheme name of the Exchange Traded Fund (ETF) schemes of Zerodha Asset Management Private Limited",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78039.pdf",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78039",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "4096788af981",
+   "source": "NSE",
+   "title": "Availability of Quant Diversified Equity All Cap Active FOF on NSE MF Invest Platform",
+   "url": "https://nsearchives.nseindia.com/content/circulars/NMF78025.pdf",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Mutual Funds",
+   "ref": "NMF78025",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "3e9c261385b3",
+   "source": "NSE",
+   "title": "DIVIDEND: Adjustment of Futures and Options contracts in the security GAIL",
+   "url": "https://nsearchives.nseindia.com/content/circulars/FAOP78038.pdf",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Futures & Options",
+   "ref": "FAOP78038",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
    "id": "2cc2932cf44a",
    "source": "NSE",
    "title": "Delisting Offer under Tender Offer scheme by Consolidated Finvest & Holdings Limited",
@@ -172,6 +997,39 @@
    "category": "Listing",
    "ref": "CML78007",
    "first_seen": "2026-12-17T10:58:11+00:00"
+  },
+  {
+   "id": "29de44aaa816",
+   "source": "NSE",
+   "title": "Listing of further issue of Lloyds Engineering Works Limited",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78040.pdf",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78040",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "260eded190a4",
+   "source": "NSE",
+   "title": "Non-Business Day for ICICI Prudential Strategic Metal and Energy Equity Fund of Fund of ICICI Mutual Fund on NSE MF Invest Platform for December 2026",
+   "url": "https://nsearchives.nseindia.com/content/circulars/NMF78030.pdf",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Mutual Funds",
+   "ref": "NMF78030",
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
+   "id": "1b0dcbd21a06",
+   "source": "NSE",
+   "title": "Revision in Scheme of Strikes in Stock Options",
+   "url": "https://nsearchives.nseindia.com/content/circulars/FAOP78036.zip",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Futures & Options",
+   "ref": "FAOP78036",
+   "first_seen": "2026-12-17T18:27:30+00:00"
   },
   {
    "id": "ca518e526327",
@@ -691,6 +1549,17 @@
    "first_seen": "2026-12-16T21:45:57+00:00"
   },
   {
+   "id": "ee9b1ebc4ba7",
+   "source": "SEBI",
+   "title": "Settlement order in the matter of Aavishkaar India Micro Venture Capital Fund",
+   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-aavishkaar-india-micro-venture-capital-fund_106335.html",
+   "date": "2026-12-16",
+   "time": null,
+   "category": "Order",
+   "ref": null,
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
    "id": "e6f26702fe80",
    "source": "SEBI",
    "title": "Notice of Demand Issued under RC No. 9339 of 2026 drawn against- Gouri Avadhut Sathe (BIUPS6942Q) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited",
@@ -975,6 +1844,17 @@
    "category": "Mutual Funds",
    "ref": "NMF78015",
    "first_seen": "2026-12-16T15:24:22+00:00"
+  },
+  {
+   "id": "0c1eff9f502f",
+   "source": "SEBI",
+   "title": "Settlement order In the matter of Stakeboat Capital Trust II",
+   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-stakeboat-capital-trust-ii_106334.html",
+   "date": "2026-12-16",
+   "time": null,
+   "category": "Order",
+   "ref": null,
+   "first_seen": "2026-12-17T18:27:30+00:00"
   },
   {
    "id": "04562a4bc993",
@@ -1604,6 +2484,17 @@
    "first_seen": "2026-12-16T00:23:15+00:00"
   },
   {
+   "id": "d657ca976e8e",
+   "source": "SEBI",
+   "title": "Notice of Attachment of Bank and Post Office Accounts 15935 of 2026 dated December 15, 2026 against Manish Mishra (PAN:AMPPM6823L), Dipak Dwiwedi (PAN:ATDPD4055C), Vivek Chauhan (PAN:AHPPC9620A), Ankur Sharma (PAN:BMIPS3640D) and Neetu Dwivedi (PAN:CTTPD8770N) [Defaulters], jointly and severally, in the matter of Investigation in the trading activities of certain entities in the scrip of Decillion Finance Limited: under Recovery Certificate No. 9316 of 2026.",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15935-of-2026-dated-december-15-2026-against-manish-mishra-pan-amppm6823l-dipak-dwiwedi-pan-atdpd4055c-vivek-chauhan-pan-ahppc9620a-anku-_106326.html",
+   "date": "2026-12-15",
+   "time": null,
+   "category": "Enforcement",
+   "ref": null,
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
    "id": "d58966c7e908",
    "source": "NSE",
    "title": "Applicability of Additional Surveillance Measure (ASM)",
@@ -1637,6 +2528,17 @@
    "first_seen": "2026-12-15T10:49:56+00:00"
   },
   {
+   "id": "b3fc5b5bb604",
+   "source": "SEBI",
+   "title": "Notice of Attachment of Demat Account and Mutual Fund Folio(s) 15936 of 2026 dated December 15, 2026 against Manish Mishra (PAN:AMPPM6823L), Dipak Dwiwedi (PAN:ATDPD4055C), Vivek Chauhan (PAN:AHPPC9620A), Ankur Sharma (PAN:BMIPS3640D) and Neetu Dwivedi (PAN:CTTPD8770N) [Defaulters], jointly and severally, in the matter of Investigation in the trading activities of certain entities in the scrip of Decillion Finance Limited: under Recovery Certificate No. 9316 of 2026.",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-account-and-mutual-fund-folio-s-15936-of-2026-dated-december-15-2026-against-manish-mishra-pan-amppm6823l-dipak-dwiwedi-pan-atdpd4055c-vivek-chauhan-pan-ahppc962-_106330.html",
+   "date": "2026-12-15",
+   "time": null,
+   "category": "Enforcement",
+   "ref": null,
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
    "id": "afeaeb0575b7",
    "source": "NSE",
    "title": "Listing of privately placed securities on capital market segment",
@@ -1646,6 +2548,17 @@
    "category": "Listing",
    "ref": "CML77971",
    "first_seen": "2026-12-15T10:49:56+00:00"
+  },
+  {
+   "id": "a835f530342e",
+   "source": "SEBI",
+   "title": "Notice of Attachment of Bank and Post Office Accounts 15933 of 2026 dated December 15, 2026 against Meenu Sharma [Defaulter] (PAN: KXYPS9957R) in the matter of Unregistered Investment Advisory Services by Meenu Sharma, Proprietor of Commodity Pandit: under Recovery Certificate No. 9326 of 2026.",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15933-of-2026-dated-december-15-2026-against-meenu-sharma-defaulter-pan-kxyps9957r-in-the-matter-of-unregistered-investment-advisory-service-_106324.html",
+   "date": "2026-12-15",
+   "time": null,
+   "category": "Enforcement",
+   "ref": null,
+   "first_seen": "2026-12-17T18:27:30+00:00"
   },
   {
    "id": "a82088e3236c",
@@ -1712,6 +2625,17 @@
    "category": "Clearing & Settlement",
    "ref": "CMPT77992",
    "first_seen": "2026-12-16T00:23:15+00:00"
+  },
+  {
+   "id": "87243093ccd6",
+   "source": "SEBI",
+   "title": "Notice of Attachment of Demat Account and Mutual Fund Folio(s) 15934 of 2026 dated December 15, 2026 against Meenu Sharma [Defaulter] (PAN: KXYPS9957R) in the matter of Unregistered Investment Advisory Services by Meenu Sharma, Proprietor of Commodity Pandit: under Recovery Certificate No. 9326 of 2026.",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-account-and-mutual-fund-folio-s-15934-of-2026-dated-december-15-2026-against-meenu-sharma-defaulter-pan-kxyps9957r-in-the-matter-of-unregistered-investment-advisor-_106328.html",
+   "date": "2026-12-15",
+   "time": null,
+   "category": "Enforcement",
+   "ref": null,
+   "first_seen": "2026-12-17T18:27:30+00:00"
   },
   {
    "id": "852863e172ab",
@@ -2781,6 +3705,17 @@
    "first_seen": "2026-12-14T20:54:58+00:00"
   },
   {
+   "id": "577abfbd8cc8",
+   "source": "SEBI",
+   "title": "Notice of Attachment of Demat Account and Mutual Fund Folio(s) 15932 of 2026 dated December 14, 2026 against Manish Mishra (PAN: AMPPM6823L), Anshu Mishra (PAN: BMIPS3480H), Dipak Dwiwedi (PAN: ATDPD4055C), Vivek Chauhan (PAN: AHPPC9620A), Ankur Sharma (PAN: BMIPS3640D), Abhay Dwivedi (PAN: CWYPD8949K), Neetu Dwivedi (PAN: CTTPD8770N), Pallavi (PAN: BRTPP3401M), and Amrit Pal Singh (PAN: DTMPS0895B), [Defaulters], jointly and severally, in the matter of Decillion Finance Limited: under Recovery Certificate No. 9317 of 2026.",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-account-and-mutual-fund-folio-s-15932-of-2026-dated-december-14-2026-against-manish-mishra-pan-amppm6823l-anshu-mishra-pan-bmips3480h-dipak-dwiwedi-pan-atdpd4-_106351.html",
+   "date": "2026-12-14",
+   "time": null,
+   "category": "Enforcement",
+   "ref": null,
+   "first_seen": "2026-12-17T18:27:30+00:00"
+  },
+  {
    "id": "5406d1c42698",
    "source": "SEBI",
    "title": "Appeal No. 7186 of 2026 filed by Keshav",
@@ -2845,6 +3780,17 @@
    "category": "Listing",
    "ref": "CML77956",
    "first_seen": "2026-12-14T20:54:58+00:00"
+  },
+  {
+   "id": "3303d916902b",
+   "source": "SEBI",
+   "title": "Notice of Attachment of Bank and Post Office Accounts 15931 of 2026 dated December 14, 2026 against Manish Mishra (PAN: AMPPM6823L), Anshu Mishra (PAN: BMIPS3480H), Dipak Dwiwedi (PAN: ATDPD4055C), Vivek Chauhan (PAN: AHPPC9620A), Ankur Sharma (PAN: BMIPS3640D), Abhay Dwivedi (PAN: CWYPD8949K), Neetu Dwivedi (PAN: CTTPD8770N), Pallavi (PAN: BRTPP3401M), and Amrit Pal Singh (PAN: DTMPS0895B), [Defaulters], jointly and severally, in the matter of Decillion Finance Limited: under Recovery Certificate No. 9317 of 2026.",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15931-of-2026-dated-december-14-2026-against-manish-mishra-pan-amppm6823l-anshu-mishra-pan-bmips3480h-dipak-dwiwedi-pan-atdpd4055c-vi-_106322.html",
+   "date": "2026-12-14",
+   "time": null,
+   "category": "Enforcement",
+   "ref": null,
+   "first_seen": "2026-12-17T18:27:30+00:00"
   },
   {
    "id": "22fbf8518ae0",
