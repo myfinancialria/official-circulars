@@ -1,11 +1,11 @@
 {
  "site": "myfinancial · Official Circulars",
- "generated_at": "2026-12-16T21:45:57+00:00",
+ "generated_at": "2026-12-17T10:58:11+00:00",
  "sources": {
   "SEBI": {
    "feed": "https://www.sebi.gov.in/sebirss.xml",
    "ok": true,
-   "last_success": "2026-12-16T21:45:57+00:00",
+   "last_success": "2026-12-17T10:58:11+00:00",
    "last_count": 30,
    "last_new": 0,
    "error": null,
@@ -14,22 +14,165 @@
   "NSE": {
    "feed": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
    "ok": true,
-   "last_success": "2026-12-16T21:45:57+00:00",
-   "last_count": 24,
-   "last_new": 1,
+   "last_success": "2026-12-17T10:58:11+00:00",
+   "last_count": 3,
+   "last_new": 3,
    "error": null
   },
   "BSE": {
    "feed": "https://www.bseindia.com/data/xml/notices.xml",
    "ok": true,
-   "last_success": "2026-12-16T21:45:57+00:00",
-   "last_count": 46,
-   "last_new": 7,
+   "last_success": "2026-12-17T10:58:11+00:00",
+   "last_count": 10,
+   "last_new": 10,
    "error": null
   }
  },
- "count": 5692,
+ "count": 5705,
  "items": [
+  {
+   "id": "8e163523f45f",
+   "source": "BSE",
+   "title": "Listing of new securities of JTL DEFENCE LIMITED",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-10/20261217-10.pdf",
+   "date": "2026-12-17",
+   "time": "15:49",
+   "category": "Listing",
+   "ref": "20261217-10",
+   "first_seen": "2026-12-17T10:58:11+00:00"
+  },
+  {
+   "id": "97f7094437f7",
+   "source": "BSE",
+   "title": "Call Money Notice for Partly Paid-up Equity Share of Anirit Ventures Limited.",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-9/20261217-9.pdf",
+   "date": "2026-12-17",
+   "time": "15:29",
+   "category": "Notice",
+   "ref": "20261217-9",
+   "first_seen": "2026-12-17T10:58:11+00:00"
+  },
+  {
+   "id": "097e95ab679f",
+   "source": "BSE",
+   "title": "Listing of Equity Shares of Atomberg Technologies Limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-8/20261217-8.pdf",
+   "date": "2026-12-17",
+   "time": "14:55",
+   "category": "Listing",
+   "ref": "20261217-8",
+   "first_seen": "2026-12-17T10:58:11+00:00"
+  },
+  {
+   "id": "1c3f0af9863e",
+   "source": "BSE",
+   "title": "Suspension of Trading in Debentures of Lodha Developers Limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-7/20261217-7.pdf",
+   "date": "2026-12-17",
+   "time": "14:49",
+   "category": "Debt",
+   "ref": "20261217-7",
+   "first_seen": "2026-12-17T10:58:11+00:00"
+  },
+  {
+   "id": "4cea4025f3c0",
+   "source": "BSE",
+   "title": "Suspension of Trading in SBI Mutual Fund Schemes",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-6/20261217-6.pdf",
+   "date": "2026-12-17",
+   "time": "14:44",
+   "category": "Mutual Funds",
+   "ref": "20261217-6",
+   "first_seen": "2026-12-17T10:58:11+00:00"
+  },
+  {
+   "id": "54fb8c1c21b3",
+   "source": "BSE",
+   "title": "Demat Auction 778",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-5/20261217-5.pdf",
+   "date": "2026-12-17",
+   "time": "13:23",
+   "category": "Clearing & Settlement",
+   "ref": "20261217-5",
+   "first_seen": "2026-12-17T10:58:11+00:00"
+  },
+  {
+   "id": "7d7fe0b764b1",
+   "source": "BSE",
+   "title": "Listing of Equity Shares of Oravel Stays Limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-4/20261217-4.pdf",
+   "date": "2026-12-17",
+   "time": "13:18",
+   "category": "Listing",
+   "ref": "20261217-4",
+   "first_seen": "2026-12-17T10:58:11+00:00"
+  },
+  {
+   "id": "bc53643ed521",
+   "source": "BSE",
+   "title": "Listing of Equity Shares of GOVINDAH NUTRITION LIMITED",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-3/20261217-3.pdf",
+   "date": "2026-12-17",
+   "time": "13:16",
+   "category": "Listing",
+   "ref": "20261217-3",
+   "first_seen": "2026-12-17T10:58:11+00:00"
+  },
+  {
+   "id": "9b8302ff334c",
+   "source": "BSE",
+   "title": "Reminder for submission of Cyber Security and Cyber Resilience Audit report for the period ended September 30, 2026",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-2/20261217-2.pdf",
+   "date": "2026-12-17",
+   "time": "11:59",
+   "category": "Compliance",
+   "ref": "20261217-2",
+   "first_seen": "2026-12-17T10:58:11+00:00"
+  },
+  {
+   "id": "5e406d424591",
+   "source": "BSE",
+   "title": "Listing of privately placed securities on the debt market segment of the Exchange",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-1/20261217-1.pdf",
+   "date": "2026-12-17",
+   "time": "11:18",
+   "category": "Listing",
+   "ref": "20261217-1",
+   "first_seen": "2026-12-17T10:58:11+00:00"
+  },
+  {
+   "id": "d2a1e642ec96",
+   "source": "NSE",
+   "title": "Settlement Calendar for Delisting Offer under Tender Offer scheme by Consolidated Finvest & Holdings Limited.",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CMPT78014.pdf",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Clearing & Settlement",
+   "ref": "CMPT78014",
+   "first_seen": "2026-12-17T10:58:11+00:00"
+  },
+  {
+   "id": "595ddf850c5c",
+   "source": "NSE",
+   "title": "Listing of privately placed securities on capital market segment",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78028.pdf",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78028",
+   "first_seen": "2026-12-17T10:58:11+00:00"
+  },
+  {
+   "id": "2cc2932cf44a",
+   "source": "NSE",
+   "title": "Delisting Offer under Tender Offer scheme by Consolidated Finvest & Holdings Limited",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78007.pdf",
+   "date": "2026-12-17",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78007",
+   "first_seen": "2026-12-17T10:58:11+00:00"
+  },
   {
    "id": "ca518e526327",
    "source": "BSE",
