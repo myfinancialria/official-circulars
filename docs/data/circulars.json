@@ -1,35 +1,57 @@
 {
  "site": "myfinancial · Official Circulars",
- "generated_at": "2026-12-21T11:50:31+00:00",
+ "generated_at": "2026-12-21T21:40:47+00:00",
  "sources": {
   "SEBI": {
    "feed": "https://www.sebi.gov.in/sebirss.xml",
    "ok": true,
-   "last_success": "2026-12-21T11:50:31+00:00",
+   "last_success": "2026-12-21T21:40:47+00:00",
    "last_count": 30,
-   "last_new": 0,
+   "last_new": 7,
    "error": null,
    "last_attempt": "2026-11-28T12:59:47+00:00"
   },
   "NSE": {
    "feed": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
    "ok": true,
-   "last_success": "2026-12-21T11:50:31+00:00",
-   "last_count": 2,
-   "last_new": 2,
+   "last_success": "2026-12-21T21:40:47+00:00",
+   "last_count": 23,
+   "last_new": 21,
    "error": null
   },
   "BSE": {
    "feed": "https://www.bseindia.com/data/xml/notices.xml",
    "ok": true,
-   "last_success": "2026-12-21T11:50:31+00:00",
-   "last_count": 20,
-   "last_new": 20,
+   "last_success": "2026-12-21T21:40:47+00:00",
+   "last_count": 2,
+   "last_new": 2,
    "error": null
   }
  },
- "count": 5892,
+ "count": 5922,
  "items": [
+  {
+   "id": "f9f7cd642f4e",
+   "source": "BSE",
+   "title": "Offer to Buy – Acquisition Window (Takeover) for HITTCO TOOLS LTD– Live Activities Schedule",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-2/20261222-2.pdf",
+   "date": "2026-12-22",
+   "time": "01:04",
+   "category": "Notice",
+   "ref": "20261222-2",
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "cb03618d56f0",
+   "source": "BSE",
+   "title": "Offer to Buy – Acquisition Window (Takeover) for SHREE KRISHNA JUTE PRODUCTS LIMITED– Live Activities Schedule",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-1/20261222-1.pdf",
+   "date": "2026-12-22",
+   "time": "01:04",
+   "category": "Notice",
+   "ref": "20261222-1",
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
   {
    "id": "656ba2ebdc75",
    "source": "BSE",
@@ -251,6 +273,226 @@
    "first_seen": "2026-12-21T11:50:31+00:00"
   },
   {
+   "id": "fddc0d5211ad",
+   "source": "NSE",
+   "title": "Change in ISIN - Bosch Limited (BOSCHLTD)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78084.pdf",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78084",
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "f808f568375d",
+   "source": "NSE",
+   "title": "Launch of Motilal Oswal Nifty Energy Index Fund NFO on NSE MF Invest Platform",
+   "url": "https://nsearchives.nseindia.com/content/circulars/NMF78068.pdf",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Mutual Funds",
+   "ref": "NMF78068",
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "d038211abb18",
+   "source": "NSE",
+   "title": "Measure in respect of companies with high Promoter as well as non - Promoter 'Encumbrance' as per Reg. 28(3) of SEBI (SAST) Regulation 2011",
+   "url": "https://nsearchives.nseindia.com/content/circulars/SURV78094.zip",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Surveillance",
+   "ref": "SURV78094",
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "ce26c8e834a5",
+   "source": "NSE",
+   "title": "Trade for Trade",
+   "url": "https://nsearchives.nseindia.com/content/circulars/SURV78091.zip",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Surveillance",
+   "ref": "SURV78091",
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "c7582d4ac27e",
+   "source": "NSE",
+   "title": "Listing of Equity Shares of Alps Digital Devices Limited (SME IPO)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78086.zip",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78086",
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "c2f2a314e62b",
+   "source": "NSE",
+   "title": "Early redemption facility for SGBs held in Physical Mode - January 2027 - March 2027",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78088.zip",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78088",
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "c23e8667dfd3",
+   "source": "NSE",
+   "title": "Applicability of Short-Term Additional Surveillance Measure (ST-ASM)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/SURV78092.zip",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Surveillance",
+   "ref": "SURV78092",
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "bd29aec5deae",
+   "source": "NSE",
+   "title": "Listing of further issues of securities",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78089.pdf",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78089",
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "bcd8db267167",
+   "source": "NSE",
+   "title": "Shifting of trading in Securities to Z Category",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78083.pdf",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78083",
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "bc704666e4b4",
+   "source": "SEBI",
+   "title": "General Remittance dated 21.12.2026 against Niranjan D Agarwal (PAN: ADFPA1858G) [“Defaulter”] in the matter of Kalahridhaan Trendz Limited under Recovery Certificate No. 9308 of 2026",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-21-12-2026-against-niranjan-d-agarwal-pan-adfpa1858g-defaulter-in-the-matter-of-kalahridhaan-trendz-limited-under-recovery-certificate-no-9308-of-2026_106393.html",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Enforcement",
+   "ref": null,
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "bba44868b0c4",
+   "source": "NSE",
+   "title": "Listing of privately placed securities on capital market segment",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78087.pdf",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78087",
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "b18d8d207d23",
+   "source": "NSE",
+   "title": "Adjustment of Futures and Options contracts in the security BOSCH LIMITED (BOSCHLTD)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CMPT78080.pdf",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Clearing & Settlement",
+   "ref": "CMPT78080",
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "b133d380ed73",
+   "source": "NSE",
+   "title": "Listing of privately placed securities on the debt market segment of the Exchange",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78100.pdf",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78100",
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "ad869ef38cc6",
+   "source": "NSE",
+   "title": "Applicability of Additional Surveillance Measure (ASM)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/SURV78090.zip",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Surveillance",
+   "ref": "SURV78090",
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "a0f42b0d058b",
+   "source": "NSE",
+   "title": "Listing & Trading of Equity Shares pursuant to Bonus Issue of Bosch Limited",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78095.pdf",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78095",
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "9e9d3abd7bce",
+   "source": "SEBI",
+   "title": "Appeal No. 7203 of 2026 filed by Utkarsh Chheda",
+   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7203-of-2026-filed-by-utkarsh-chheda_106397.html",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Order",
+   "ref": null,
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "939eeee27780",
+   "source": "NSE",
+   "title": "DIVIDEND: Adjustment of Futures and Options contracts in the security GAIL",
+   "url": "https://nsearchives.nseindia.com/content/circulars/FAOP78096.pdf",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Futures & Options",
+   "ref": "FAOP78096",
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "936b9fa6ba55",
+   "source": "SEBI",
+   "title": "Appeal No. 7205 of 2026 filed by Nitin Goel",
+   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7205-of-2026-filed-by-nitin-goel_106401.html",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Order",
+   "ref": null,
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "7d7e97b853a8",
+   "source": "SEBI",
+   "title": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
+   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7204-of-2026-filed-by-dharmesh-mukesh-sarwan_106399.html",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Order",
+   "ref": null,
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "79bd3417d05c",
+   "source": "NSE",
+   "title": "Suspension of trading in Non-Convertible Securities (Privately Placed)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78081.pdf",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78081",
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
    "id": "713698107d4b",
    "source": "NSE",
    "title": "Early Pay-in of Securities for Bosch Limited (BOSCHLTD)",
@@ -260,6 +502,83 @@
    "category": "Clearing & Settlement",
    "ref": "CMPT78070",
    "first_seen": "2026-12-21T11:50:31+00:00"
+  },
+  {
+   "id": "6cd0e783a380",
+   "source": "NSE",
+   "title": "Settlement Calendar for Takeover Offer under Tender Offer scheme by HITTCO TOOLS LIMITED",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CMPT78101.pdf",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Clearing & Settlement",
+   "ref": "CMPT78101",
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "54d2f7259c7e",
+   "source": "SEBI",
+   "title": "General Remittance dated 21.12.2026 against Rajesh Nath (PAN: EDRPR4810K) and Shubham Rai (PAN: DXSPR9776L) [“Defaulters”] in the matter of Unregistered Investment Advisory under Recovery Certificate No. 7544 of 2024",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-21-12-2026-against-rajesh-nath-pan-edrpr4810k-and-shubham-rai-pan-dxspr9776l-defaulters-in-the-matter-of-unregistered-investment-advisory-under-recovery-certificate-_106395.html",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Enforcement",
+   "ref": null,
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "4c6f0ec99dcd",
+   "source": "NSE",
+   "title": "Listing of Equity Shares of Dasra Healthcare Limited (SME IPO)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78093.zip",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78093",
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "49536b59b6e1",
+   "source": "NSE",
+   "title": "Applicability of Enhanced Surveillance Measure (ESM)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/SURV78082.zip",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Surveillance",
+   "ref": "SURV78082",
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "42f50afc2b44",
+   "source": "NSE",
+   "title": "Settlement Calendar for Takeover Offer under Tender Offer scheme by SHREE KRISHNA JUTE PRODUCTS LIMITED",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CMPT78099.pdf",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Clearing & Settlement",
+   "ref": "CMPT78099",
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "3bcd7c295343",
+   "source": "NSE",
+   "title": "Common Advertisement Code for Specified SEBI Regulated Entities",
+   "url": "https://nsearchives.nseindia.com/content/circulars/COMP78097.pdf",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "COMP",
+   "ref": "COMP78097",
+   "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "200cb65396da",
+   "source": "SEBI",
+   "title": "Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate",
+   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html",
+   "date": "2026-12-21",
+   "time": null,
+   "category": "Press Release",
+   "ref": null,
+   "first_seen": "2026-12-21T21:40:47+00:00"
   },
   {
    "id": "1f7837b41bf6",
@@ -898,6 +1217,17 @@
    "category": "Surveillance",
    "ref": "SURV78067",
    "first_seen": "2026-12-18T18:08:22+00:00"
+  },
+  {
+   "id": "6734db76369c",
+   "source": "SEBI",
+   "title": "Judgment dated 18.12.2026 passed by the Hon’ble SEBI Special Court, Mumbai in SEBI Special Case No. 35 of 2015 – SEBI v Prakash Fotran Softech Ltd and Anr.",
+   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/judgment-dated-18-12-2026-passed-by-the-hon-ble-sebi-special-court-mumbai-in-sebi-special-case-no-35-of-2015-sebi-v-prakash-fotran-softech-ltd-and-anr-_106403.html",
+   "date": "2026-12-18",
+   "time": null,
+   "category": "Order",
+   "ref": null,
+   "first_seen": "2026-12-21T21:40:47+00:00"
   },
   {
    "id": "66382d6d040b",
