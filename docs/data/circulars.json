@@ -1,35 +1,288 @@
 {
  "site": "myfinancial · Official Circulars",
- "generated_at": "2026-12-21T21:40:47+00:00",
+ "generated_at": "2026-12-22T11:38:28+00:00",
  "sources": {
   "SEBI": {
    "feed": "https://www.sebi.gov.in/sebirss.xml",
    "ok": true,
-   "last_success": "2026-12-21T21:40:47+00:00",
+   "last_success": "2026-12-22T11:38:28+00:00",
    "last_count": 30,
-   "last_new": 7,
+   "last_new": 1,
    "error": null,
    "last_attempt": "2026-11-28T12:59:47+00:00"
   },
   "NSE": {
    "feed": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
    "ok": true,
-   "last_success": "2026-12-21T21:40:47+00:00",
-   "last_count": 23,
-   "last_new": 21,
+   "last_success": "2026-12-22T11:38:28+00:00",
+   "last_count": 10,
+   "last_new": 10,
    "error": null
   },
   "BSE": {
    "feed": "https://www.bseindia.com/data/xml/notices.xml",
    "ok": true,
-   "last_success": "2026-12-21T21:40:47+00:00",
-   "last_count": 2,
-   "last_new": 2,
+   "last_success": "2026-12-22T11:38:28+00:00",
+   "last_count": 25,
+   "last_new": 23,
    "error": null
   }
  },
- "count": 5922,
+ "count": 5956,
  "items": [
+  {
+   "id": "47408fbf88fc",
+   "source": "BSE",
+   "title": "Rights Issues of Kairosoft AI Solutions Limited (Scrip Code- 506122)",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-25/20261222-25.pdf",
+   "date": "2026-12-22",
+   "time": "17:07",
+   "category": "Listing",
+   "ref": "20261222-25",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "e8a67384450f",
+   "source": "BSE",
+   "title": "Settlement Holidays for the Calendar Year 2027",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-24/20261222-24.pdf",
+   "date": "2026-12-22",
+   "time": "16:56",
+   "category": "Clearing & Settlement",
+   "ref": "20261222-24",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "69df079b8cdd",
+   "source": "BSE",
+   "title": "Bonus Issue of SHIVALIK BIMETAL CONTROLS LTD. (Scrip Code- 513097)",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-23/20261222-23.pdf",
+   "date": "2026-12-22",
+   "time": "16:50",
+   "category": "Listing",
+   "ref": "20261222-23",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "b7dfd384cff2",
+   "source": "BSE",
+   "title": "Listing of New Securities of Exhicon Events Media Solutions Limited.",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-22/20261222-22.pdf",
+   "date": "2026-12-22",
+   "time": "16:38",
+   "category": "Listing",
+   "ref": "20261222-22",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "91bebb7507a6",
+   "source": "BSE",
+   "title": "No Dealings in Partly Paid Equity Shares of Mihika Industries Ltd. (Scrip Code- 890247)",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-21/20261222-21.pdf",
+   "date": "2026-12-22",
+   "time": "16:35",
+   "category": "Notice",
+   "ref": "20261222-21",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "fc6f047422e3",
+   "source": "BSE",
+   "title": "Listing of new Securities Exhicon Events Media Solutions Limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-20/20261222-20.pdf",
+   "date": "2026-12-22",
+   "time": "16:28",
+   "category": "Listing",
+   "ref": "20261222-20",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "25449a5acb3f",
+   "source": "BSE",
+   "title": "Listing of New Securities of Rekvina Laboratories Ltd.",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-19/20261222-19.pdf",
+   "date": "2026-12-22",
+   "time": "16:26",
+   "category": "Listing",
+   "ref": "20261222-19",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "3081f0486d17",
+   "source": "BSE",
+   "title": "Trading Holidays for the Calendar Year 2027 for Currency Derivatives Segments and Debt Segment (NDS-RST and Tri Party Repo)",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-18/20261222-18.pdf",
+   "date": "2026-12-22",
+   "time": "16:20",
+   "category": "Derivatives",
+   "ref": "20261222-18",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "685aa277d2ee",
+   "source": "BSE",
+   "title": "Listing of Equity Shares of Svatantra Microfin Limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-17/20261222-17.pdf",
+   "date": "2026-12-22",
+   "time": "16:16",
+   "category": "Listing",
+   "ref": "20261222-17",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "1dccf1b869b7",
+   "source": "BSE",
+   "title": "Change in Name of Company - Shah Foods Ltd",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-16/20261222-16.pdf",
+   "date": "2026-12-22",
+   "time": "16:12",
+   "category": "Notice",
+   "ref": "20261222-16",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "ed0d0c02794d",
+   "source": "BSE",
+   "title": "Listing of New Securities of Exhicon Events Media Solutions Limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-14/20261222-14.pdf",
+   "date": "2026-12-22",
+   "time": "16:11",
+   "category": "Listing",
+   "ref": "20261222-14",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "cbaa286724f6",
+   "source": "BSE",
+   "title": "Change in Name of Company - Lippi Systems Ltd",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-15/20261222-15.pdf",
+   "date": "2026-12-22",
+   "time": "16:11",
+   "category": "Notice",
+   "ref": "20261222-15",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "f2e62086dbe4",
+   "source": "BSE",
+   "title": "Change in group of equity shares of Paptech Corp Limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-13/20261222-13.pdf",
+   "date": "2026-12-22",
+   "time": "16:08",
+   "category": "Notice",
+   "ref": "20261222-13",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "b05b0afe591a",
+   "source": "BSE",
+   "title": "Change in the Group of Equity Shares of META TECH VENTURES LIMITED",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-12/20261222-12.pdf",
+   "date": "2026-12-22",
+   "time": "16:06",
+   "category": "Notice",
+   "ref": "20261222-12",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "32a2ee2cfbba",
+   "source": "BSE",
+   "title": "Listing of Equity Shares of SILLVERTON INDUSTRIES LIMITED",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-11/20261222-11.pdf",
+   "date": "2026-12-22",
+   "time": "16:05",
+   "category": "Listing",
+   "ref": "20261222-11",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "ea989fc44a14",
+   "source": "BSE",
+   "title": "Suspension of trading in Debt Securities of AGRI XCHNG 2025",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-10/20261222-10.pdf",
+   "date": "2026-12-22",
+   "time": "15:56",
+   "category": "Debt",
+   "ref": "20261222-10",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "a326c048d4cb",
+   "source": "BSE",
+   "title": "Listing of privately placed securities on the debt market segment of the Exchange",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-9/20261222-9.pdf",
+   "date": "2026-12-22",
+   "time": "15:32",
+   "category": "Listing",
+   "ref": "20261222-9",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "610bf965c6c7",
+   "source": "BSE",
+   "title": "Trading Holidays for the Calendar Year 2027 for Equity and Equity Derivatives Segments",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-8/20261222-8.pdf",
+   "date": "2026-12-22",
+   "time": "13:50",
+   "category": "Derivatives",
+   "ref": "20261222-8",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "efead3238e9e",
+   "source": "BSE",
+   "title": "Demat Auction 781",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-6/20261222-6.pdf",
+   "date": "2026-12-22",
+   "time": "13:17",
+   "category": "Clearing & Settlement",
+   "ref": "20261222-6",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "b64e4c3e95b2",
+   "source": "BSE",
+   "title": "Part Redemption of PTCs of INDIA UNIVERSAL TRUST AL2",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-7/20261222-7.pdf",
+   "date": "2026-12-22",
+   "time": "13:17",
+   "category": "Notice",
+   "ref": "20261222-7",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "b3665407ff33",
+   "source": "BSE",
+   "title": "Part Redemption of Debentures of Companies",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-5/20261222-5.pdf",
+   "date": "2026-12-22",
+   "time": "13:11",
+   "category": "Debt",
+   "ref": "20261222-5",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "ee872de7af3f",
+   "source": "BSE",
+   "title": "SME IPO- Draft Offer Document",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-4/20261222-4.pdf",
+   "date": "2026-12-22",
+   "time": "12:46",
+   "category": "Listing",
+   "ref": "20261222-4",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "fb3cbf66b718",
+   "source": "BSE",
+   "title": "Non-Competitive Bidding for Auction of GoI dated Securities (G-secs) on December 24, 2026",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-3/20261222-3.pdf",
+   "date": "2026-12-22",
+   "time": "08:15",
+   "category": "Clearing & Settlement",
+   "ref": "20261222-3",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
   {
    "id": "f9f7cd642f4e",
    "source": "BSE",
@@ -51,6 +304,116 @@
    "category": "Notice",
    "ref": "20261222-1",
    "first_seen": "2026-12-21T21:40:47+00:00"
+  },
+  {
+   "id": "d6d253121389",
+   "source": "NSE",
+   "title": "List of Securities Moving to Stage II of Graded Surveillance Measure (GSM)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/SURV78115.pdf",
+   "date": "2026-12-22",
+   "time": null,
+   "category": "Surveillance",
+   "ref": "SURV78115",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "bbf2d8a7e15d",
+   "source": "NSE",
+   "title": "Trading holidays for the calendar year 2027",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf",
+   "date": "2026-12-22",
+   "time": null,
+   "category": "Trading",
+   "ref": "CMTR78111",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "a08f51ef7314",
+   "source": "NSE",
+   "title": "Corrigendum to Circular on Listing & Trading of Equity Shares pursuant to Bonus Issue of Bosch Limited",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78106.pdf",
+   "date": "2026-12-22",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78106",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "72ce2b6df7c7",
+   "source": "NSE",
+   "title": "Trading holidays for the calendar year 2027",
+   "url": "https://nsearchives.nseindia.com/content/circulars/FAOP78112.pdf",
+   "date": "2026-12-22",
+   "time": null,
+   "category": "Futures & Options",
+   "ref": "FAOP78112",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "4a18c883b284",
+   "source": "NSE",
+   "title": "Margin Waiver on Subsequent Buy/Sell Transactions Post Early Pay-In (EPI) in Cash Segment",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CMPT78121.zip",
+   "date": "2026-12-22",
+   "time": null,
+   "category": "Clearing & Settlement",
+   "ref": "CMPT78121",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "2138f8e5cab1",
+   "source": "NSE",
+   "title": "Suspension of trading in Non-Convertible Securities (Privately Placed)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78103.pdf",
+   "date": "2026-12-22",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78103",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "1a053f23c5e1",
+   "source": "NSE",
+   "title": "Trade for Trade - Dasra Healthcare Limited (SME IPO)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78107.pdf",
+   "date": "2026-12-22",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78107",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "135de8e22e9a",
+   "source": "NSE",
+   "title": "Trade for Trade - Alps Digital Devices Limited (SME IPO)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78108.pdf",
+   "date": "2026-12-22",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78108",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "06ac203a2c67",
+   "source": "NSE",
+   "title": "Listing of Equity Shares of Sillverton Industries Limited (IPO)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78113.pdf",
+   "date": "2026-12-22",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78113",
+   "first_seen": "2026-12-22T11:38:28+00:00"
+  },
+  {
+   "id": "053c08803d54",
+   "source": "NSE",
+   "title": "Trading holidays for the calendar year 2027",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CD78114.pdf",
+   "date": "2026-12-22",
+   "time": null,
+   "category": "Currency Derivatives",
+   "ref": "CD78114",
+   "first_seen": "2026-12-22T11:38:28+00:00"
   },
   {
    "id": "656ba2ebdc75",
@@ -1063,6 +1426,17 @@
    "category": "Listing",
    "ref": "CML78059",
    "first_seen": "2026-12-18T18:08:22+00:00"
+  },
+  {
+   "id": "c8c8392b5a58",
+   "source": "SEBI",
+   "title": "Judgment dated 18.12.2026 passed by the Hon’ble SEBI Special Court, Mumbai in SEBI Special Case No. 58 of 2016 - SEBI v. Prakash Ceramics Limited & Anr.",
+   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/judgment-dated-18-12-2026-passed-by-the-hon-ble-sebi-special-court-mumbai-in-sebi-special-case-no-58-of-2016-sebi-v-prakash-ceramics-limited-and-anr-_106390.html",
+   "date": "2026-12-18",
+   "time": null,
+   "category": "Order",
+   "ref": null,
+   "first_seen": "2026-12-22T11:38:28+00:00"
   },
   {
    "id": "c31289966426",
