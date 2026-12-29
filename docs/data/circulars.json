@@ -1,35 +1,387 @@
 {
  "site": "myfinancial · Official Circulars",
- "generated_at": "2026-12-28T23:23:08+00:00",
+ "generated_at": "2026-12-29T12:34:29+00:00",
  "sources": {
   "SEBI": {
    "feed": "https://www.sebi.gov.in/sebirss.xml",
    "ok": true,
-   "last_success": "2026-12-28T23:23:08+00:00",
+   "last_success": "2026-12-29T12:34:29+00:00",
    "last_count": 30,
-   "last_new": 0,
+   "last_new": 6,
    "error": null,
    "last_attempt": "2026-11-28T12:59:47+00:00"
   },
   "NSE": {
    "feed": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
    "ok": true,
-   "last_success": "2026-12-28T23:23:08+00:00",
-   "last_count": 24,
-   "last_new": 11,
+   "last_success": "2026-12-29T12:34:29+00:00",
+   "last_count": 6,
+   "last_new": 6,
    "error": null
   },
   "BSE": {
    "feed": "https://www.bseindia.com/data/xml/notices.xml",
    "ok": true,
-   "last_success": "2026-12-28T23:23:08+00:00",
-   "last_count": 50,
-   "last_new": 22,
+   "last_success": "2026-12-29T12:34:29+00:00",
+   "last_count": 26,
+   "last_new": 26,
    "error": null
   }
  },
  "count": 6000,
  "items": [
+  {
+   "id": "319a413ed257",
+   "source": "BSE",
+   "title": "Listing of further securities issued by the companies under ESOP / ESOS",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-26/20261229-26.pdf",
+   "date": "2026-12-29",
+   "time": "17:55",
+   "category": "Listing",
+   "ref": "20261229-26",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "0e542540f16b",
+   "source": "BSE",
+   "title": "Clarification Received from the Companies",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-25/20261229-25.pdf",
+   "date": "2026-12-29",
+   "time": "17:50",
+   "category": "Notice",
+   "ref": "20261229-25",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "31f7dba5d420",
+   "source": "BSE",
+   "title": "Listing of New Securities of Sealmatic India Limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-24/20261229-24.pdf",
+   "date": "2026-12-29",
+   "time": "17:25",
+   "category": "Listing",
+   "ref": "20261229-24",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "cd179f8a7b57",
+   "source": "BSE",
+   "title": "Listing of New Securities of PRIME FRESH LIMITED",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-23/20261229-23.pdf",
+   "date": "2026-12-29",
+   "time": "17:15",
+   "category": "Listing",
+   "ref": "20261229-23",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "c96654c74d04",
+   "source": "BSE",
+   "title": "Listing of New Securities of Shri Gang Industries & Allied Products Limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-22/20261229-22.pdf",
+   "date": "2026-12-29",
+   "time": "17:04",
+   "category": "Listing",
+   "ref": "20261229-22",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "5b6b1b9d2f74",
+   "source": "BSE",
+   "title": "Listing of New Securities of Steel Exchange India Ltd.",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-21/20261229-21.pdf",
+   "date": "2026-12-29",
+   "time": "16:59",
+   "category": "Listing",
+   "ref": "20261229-21",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "052292d930e2",
+   "source": "BSE",
+   "title": "CORPORATE ACTION IN SLB SECURITIES",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-20/20261229-20.pdf",
+   "date": "2026-12-29",
+   "time": "16:58",
+   "category": "Notice",
+   "ref": "20261229-20",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "f93f009d8e2a",
+   "source": "BSE",
+   "title": "Tender Offer (Buyback) of Equity Shares of Kama Holdings Limited (Scrip Code- 532468)",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-19/20261229-19.pdf",
+   "date": "2026-12-29",
+   "time": "16:39",
+   "category": "Corporate Action",
+   "ref": "20261229-19",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "f0e01d7f824a",
+   "source": "BSE",
+   "title": "Suspension of Trading in Debentures and Bonds of the Companies",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-18/20261229-18.pdf",
+   "date": "2026-12-29",
+   "time": "16:35",
+   "category": "Debt",
+   "ref": "20261229-18",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "49b63fee81e2",
+   "source": "BSE",
+   "title": "New ISIN Number on Stock Split of Hypersoft Technologies Ltd (Scrip Code:539724)",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-17/20261229-17.pdf",
+   "date": "2026-12-29",
+   "time": "16:31",
+   "category": "Corporate Action",
+   "ref": "20261229-17",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "69aa41c2e489",
+   "source": "BSE",
+   "title": "Part Redemption of Debentures of Provident Cedar Private limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-16/20261229-16.pdf",
+   "date": "2026-12-29",
+   "time": "16:30",
+   "category": "Debt",
+   "ref": "20261229-16",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "16c60ab97bbd",
+   "source": "BSE",
+   "title": "Suspension of Trading in Debt Securities of Companies",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-15/20261229-15.pdf",
+   "date": "2026-12-29",
+   "time": "16:29",
+   "category": "Debt",
+   "ref": "20261229-15",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "22c4c0acb05a",
+   "source": "BSE",
+   "title": "Part Redemption of LIQUID GOLD SERIES 14",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-14/20261229-14.pdf",
+   "date": "2026-12-29",
+   "time": "16:28",
+   "category": "Notice",
+   "ref": "20261229-14",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "9d94cc9a2b32",
+   "source": "BSE",
+   "title": "SETTLEMENT PROGRAMME FOR THE CURRENCY DERIVATIVES SEGMENT FOR THE PERIOD FROM 01.01.2027 TO 31.01.2027",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-13/20261229-13.pdf",
+   "date": "2026-12-29",
+   "time": "16:21",
+   "category": "Derivatives",
+   "ref": "20261229-13",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "df3d46fe19b0",
+   "source": "BSE",
+   "title": "Listing of Equity Shares of KRISHNA BUILDSPACE LIMITED",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-11/20261229-11.pdf",
+   "date": "2026-12-29",
+   "time": "16:14",
+   "category": "Listing",
+   "ref": "20261229-11",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "b07be95a5dd9",
+   "source": "BSE",
+   "title": "Listing of Equity Shares of Supreet Chemicals Limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-12/20261229-12.pdf",
+   "date": "2026-12-29",
+   "time": "16:14",
+   "category": "Listing",
+   "ref": "20261229-12",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "9eb3ca700c36",
+   "source": "BSE",
+   "title": "Listing of Equity Shares of Sagar Defence Engineering Limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-10/20261229-10.pdf",
+   "date": "2026-12-29",
+   "time": "16:14",
+   "category": "Listing",
+   "ref": "20261229-10",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "2782829ebae6",
+   "source": "BSE",
+   "title": "Listing of New Securities of SYSTEMATIC INDUSTRIES LIMITED",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-9/20261229-9.pdf",
+   "date": "2026-12-29",
+   "time": "16:12",
+   "category": "Listing",
+   "ref": "20261229-9",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "c1394832977f",
+   "source": "BSE",
+   "title": "Rights Issue of AVIO SMART MARKET STACK LIMITED (Scrip Code- 532694)",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-8/20261229-8.pdf",
+   "date": "2026-12-29",
+   "time": "16:03",
+   "category": "Listing",
+   "ref": "20261229-8",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "5dffcb8c0135",
+   "source": "BSE",
+   "title": "Listing of Equity Shares of MAHARAJA POLYFAB LIMITED",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-7/20261229-7.pdf",
+   "date": "2026-12-29",
+   "time": "13:35",
+   "category": "Listing",
+   "ref": "20261229-7",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "2b22cdba183a",
+   "source": "BSE",
+   "title": "Demat Auction 785",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-6/20261229-6.pdf",
+   "date": "2026-12-29",
+   "time": "13:27",
+   "category": "Clearing & Settlement",
+   "ref": "20261229-6",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "d6cbe5d717f2",
+   "source": "BSE",
+   "title": "Listing of privately placed securities on the debt market segment of the Exchange",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-5/20261229-5.pdf",
+   "date": "2026-12-29",
+   "time": "13:19",
+   "category": "Listing",
+   "ref": "20261229-5",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "8b6ec00692c6",
+   "source": "BSE",
+   "title": "Additional Exposure Margin on Securities under MWPL_01012027",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-4/20261229-4.pdf",
+   "date": "2026-12-29",
+   "time": "13:06",
+   "category": "Clearing & Settlement",
+   "ref": "20261229-4",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "13e0abbe6a14",
+   "source": "BSE",
+   "title": "Offer to Buy – Acquisition Window (Takeover) for TECHNOJET CONSULTANTS LIMITED– Live Activities Schedule",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-3/20261229-3.pdf",
+   "date": "2026-12-29",
+   "time": "11:38",
+   "category": "Notice",
+   "ref": "20261229-3",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "87ffc3fd5989",
+   "source": "BSE",
+   "title": "Change in group of equity shares of Neptune Holidays Limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-2/20261229-2.pdf",
+   "date": "2026-12-29",
+   "time": "10:22",
+   "category": "Trading",
+   "ref": "20261229-2",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "555b2968ca71",
+   "source": "BSE",
+   "title": "Non-Competitive Bidding for Auction of GoI dated Securities (G-secs) on January 01, 2027",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261229-1/20261229-1.pdf",
+   "date": "2026-12-29",
+   "time": "08:42",
+   "category": "Clearing & Settlement",
+   "ref": "20261229-1",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "ed49f5036cad",
+   "source": "NSE",
+   "title": "Revised Settlement Calendar for Takeover Offer under Tender Offer scheme of Tribhovandas Bhimji Zaveri Limited",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CMPT78260.pdf",
+   "date": "2026-12-29",
+   "time": null,
+   "category": "Clearing & Settlement",
+   "ref": "CMPT78260",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "de402e17e2a2",
+   "source": "NSE",
+   "title": "Listing of privately placed securities on the debt market segment of the Exchange",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78262.pdf",
+   "date": "2026-12-29",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78262",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "dc5663eb1a7a",
+   "source": "NSE",
+   "title": "Applicability of Enhanced Surveillance Measure (ESM)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/SURV78255.zip",
+   "date": "2026-12-29",
+   "time": null,
+   "category": "Surveillance",
+   "ref": "SURV78255",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "5adfcee4171d",
+   "source": "NSE",
+   "title": "Trade for Trade - Eco Fuel Systems (India) Limited (SME IPO)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78229.pdf",
+   "date": "2026-12-29",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78229",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "549d5dad3c9c",
+   "source": "NSE",
+   "title": "Listing of privately placed securities on capital market segment",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78254.pdf",
+   "date": "2026-12-29",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78254",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
+   "id": "48423a4635f1",
+   "source": "NSE",
+   "title": "Listing of Equity Shares of Krishna Buildspace Limited (IPO)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78258.pdf",
+   "date": "2026-12-29",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78258",
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
   {
    "id": "a399910ea626",
    "source": "BSE",
@@ -636,6 +988,17 @@
    "first_seen": "2026-12-28T23:23:08+00:00"
   },
   {
+   "id": "c41e05e5b9f8",
+   "source": "SEBI",
+   "title": "General Remittance Advice against: M.L. Nagda (PAN: AAOPN7420K), A.R.Shingewar (PAN: AABPS3329R) and Madangopal Murllidhar Mundhra (PAN: AKBPM2697N), jointly & severally, [Defaulters], in the matter of Liberty Phosphate Limited: under Recovery Certificate No. 3488 of 2021.",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-m-l-nagda-pan-aaopn7420k-a-r-shingewar-pan-aabps3329r-and-madangopal-murllidhar-mundhra-pan-akbpm2697n-jointly-and-severally-defaulters-in-the-matter-o-_106524.html",
+   "date": "2026-12-28",
+   "time": null,
+   "category": "Enforcement",
+   "ref": null,
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
    "id": "bdc452586004",
    "source": "NSE",
    "title": "Settlement Calendar for Takeover Offer under Tender Offer scheme by Oseaspre Consultants Ltd.",
@@ -645,6 +1008,17 @@
    "category": "Clearing & Settlement",
    "ref": "CMPT78228",
    "first_seen": "2026-12-28T13:09:00+00:00"
+  },
+  {
+   "id": "bb6a736c917e",
+   "source": "SEBI",
+   "title": "General Remittance Advice against: Amesh Surajlal Jaiswal (PAN: AFZPJ0067Q) [Defaulter], in the matter of Market Manipulation using social media in the scrip of Moksh Ornaments Limited: under Recovery Certificate No. 9301 of 2026",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-amesh-surajlal-jaiswal-pan-afzpj0067q-defaulter-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-recovery-_106526.html",
+   "date": "2026-12-28",
+   "time": null,
+   "category": "Enforcement",
+   "ref": null,
+   "first_seen": "2026-12-29T12:34:29+00:00"
   },
   {
    "id": "b01f8f437c15",
@@ -724,6 +1098,17 @@
    "first_seen": "2026-12-28T23:23:08+00:00"
   },
   {
+   "id": "8bce4a5f0fc5",
+   "source": "SEBI",
+   "title": "General Remittance Advice against: Phool Chand Bisay (PAN: AIQPB4211L), Vinayak Homes and Real Estate (PAN: AADCV4004B), Jitendra Bisay (PAN: AFZPB2659A) and Yogendra Bisay (PAN: AFQPB2353A), jointly & severally, [Defaulters], in the matter of Vinayak Homes and Real Estate Limited: under Recovery Certificate No. 3166 of 2020",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-phool-chand-bisay-pan-aiqpb4211l-vinayak-homes-and-real-estate-pan-aadcv4004b-jitendra-bisay-pan-afzpb2659a-and-yogendra-bisay-pan-afqpb2353a-jointly-_106522.html",
+   "date": "2026-12-28",
+   "time": null,
+   "category": "Enforcement",
+   "ref": null,
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
    "id": "82eaae33d169",
    "source": "NSE",
    "title": "Revised list of Cross Margin Eligible Exchange Traded Funds (ETFs)",
@@ -788,6 +1173,17 @@
    "category": "Listing",
    "ref": "CML78245",
    "first_seen": "2026-12-28T23:23:08+00:00"
+  },
+  {
+   "id": "39960d618364",
+   "source": "SEBI",
+   "title": "General Remittance Advice against: Active Rural Development India Limited (PAN: AAJCA8863D), Dilip Kumar Diwakar (PAN: ABGPD2004E), Polanki Umashankar Rao (PAN: ATYPR9064L), Ganesh Kumar Singh (PAN: BMSPS6948C) and Vandana Saha (PAN: DFDPS3198A), jointly & severally, [Defaulters], in the matter of Active Rural Development Limited: under Recovery Certificate No. 4759 of 2022.",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-active-rural-development-india-limited-pan-aajca8863d-dilip-kumar-diwakar-pan-abgpd2004e-polanki-umashankar-rao-pan-atypr9064l-ganesh-kumar-singh-pan-b-_106518.html",
+   "date": "2026-12-28",
+   "time": null,
+   "category": "Enforcement",
+   "ref": null,
+   "first_seen": "2026-12-29T12:34:29+00:00"
   },
   {
    "id": "31a17efe1b32",
@@ -2594,6 +2990,17 @@
    "first_seen": "2026-12-23T19:36:32+00:00"
   },
   {
+   "id": "bf4106438552",
+   "source": "SEBI",
+   "title": "Settlement order in respect of Summary Settlement Applications in the matter of Altacura AI Absolute Return Fund LLP",
+   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-summary-settlement-applications-in-the-matter-of-altacura-ai-absolute-return-fund-llp_106516.html",
+   "date": "2026-12-23",
+   "time": null,
+   "category": "Order",
+   "ref": null,
+   "first_seen": "2026-12-29T12:34:29+00:00"
+  },
+  {
    "id": "bce35c345cf9",
    "source": "NSE",
    "title": "SLBS - Settlement Calendar for January 2027",
@@ -2625,6 +3032,17 @@
    "category": "MSD",
    "ref": "MSD78183",
    "first_seen": "2026-12-23T19:36:32+00:00"
+  },
+  {
+   "id": "a8535dc257f3",
+   "source": "SEBI",
+   "title": "SETTLEMENT ORDER IN RESPECT OF IN THE MATTER OF KOTAK INDIA VENTURE FUND II",
+   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-in-the-matter-of-kotak-india-venture-fund-ii_106520.html",
+   "date": "2026-12-23",
+   "time": null,
+   "category": "Order",
+   "ref": null,
+   "first_seen": "2026-12-29T12:34:29+00:00"
   },
   {
    "id": "a734d4ff3430",
@@ -65610,424 +66028,6 @@
    "time": "20:01",
    "category": "Clearing & Settlement",
    "ref": "20260909-49",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "cf2702b197c9",
-   "source": "BSE",
-   "title": "TRADING AND SETTLEMENT PROGRAMME FOR SLB SEGMENT FOR PERIOD FROM 01.10.2026 TO 31.10.2026",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-46/20260909-46.pdf",
-   "date": "2026-09-09",
-   "time": "20:01",
-   "category": "Clearing & Settlement",
-   "ref": "20260909-46",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "8c194d57a262",
-   "source": "BSE",
-   "title": "TRADING AND SETTLEMENT PROGRAMME FOR CORPORATE DEBT SEGMENT FOR THE PERIOD FROM 01.10.2026 to 31.10.2026",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-50/20260909-50.pdf",
-   "date": "2026-09-09",
-   "time": "20:01",
-   "category": "Debt",
-   "ref": "20260909-50",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "6065a484bb66",
-   "source": "BSE",
-   "title": "Revised TRADING AND SETTLEMENT PROGRAMME FOR CASH SEGMENT FOR THE PERIOD FROM 01.09.2026 TO 30.09.2026 – T+1 & T+0 Settlement Cycle",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-45/20260909-45.pdf",
-   "date": "2026-09-09",
-   "time": "20:01",
-   "category": "Clearing & Settlement",
-   "ref": "20260909-45",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "5a3485d07537",
-   "source": "BSE",
-   "title": "TRADING AND SETTLEMENT PROGRAMME FOR BASKET REPO & SPECIAL REPO SEGMENT FOR THE PERIOD FROM 01.10.2026 to 31.10.2026",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-47/20260909-47.pdf",
-   "date": "2026-09-09",
-   "time": "20:01",
-   "category": "Clearing & Settlement",
-   "ref": "20260909-47",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "fd0880d97bec",
-   "source": "BSE",
-   "title": "SETTLEMENT PROGRAMME FOR THE F & O SEGMENT FOR THE PERIOD FROM 01.10.2026 TO 31.10.2026",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-44/20260909-44.pdf",
-   "date": "2026-09-09",
-   "time": "20:00",
-   "category": "Clearing & Settlement",
-   "ref": "20260909-44",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "b5ceb2460aa8",
-   "source": "BSE",
-   "title": "TRADING AND SETTLEMENT PROGRAMME FOR CASH SEGMENT FOR THE PERIOD FROM 01.10.2026 TO 31.10.2026 – T+1 & T+0 Settlement Cycle",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-42/20260909-42.pdf",
-   "date": "2026-09-09",
-   "time": "20:00",
-   "category": "Clearing & Settlement",
-   "ref": "20260909-42",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "956eb9367eaa",
-   "source": "BSE",
-   "title": "SETTLEMENT PROGRAMME FOR THE CURRENCY DERIVATIVES SEGMENT FOR THE PERIOD FROM 01.10.2026 TO 31.10.2026",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-43/20260909-43.pdf",
-   "date": "2026-09-09",
-   "time": "20:00",
-   "category": "Derivatives",
-   "ref": "20260909-43",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "93106ab49c01",
-   "source": "BSE",
-   "title": "Public Issue of VEEGALAND DEVELOPERS LIMITED - Allocation to Anchor Investors",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-41/20260909-41.pdf",
-   "date": "2026-09-09",
-   "time": "19:52",
-   "category": "Listing",
-   "ref": "20260909-41",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "a977937d86b0",
-   "source": "BSE",
-   "title": "Change in BSE Power Index Methodology",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-40/20260909-40.pdf",
-   "date": "2026-09-09",
-   "time": "19:18",
-   "category": "Notice",
-   "ref": "20260909-40",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "55899b14c514",
-   "source": "BSE",
-   "title": "Merger of BANDHAN CRISIL-IBX 10:90 GILT + SDL INDEX – DEC 2029 FUND to BANDHAN SHORT DURATION FUND scheme on BSE StAR MF Platform.",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-39/20260909-39.pdf",
-   "date": "2026-09-09",
-   "time": "19:13",
-   "category": "Mutual Funds",
-   "ref": "20260909-39",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "4f21f0143d61",
-   "source": "BSE",
-   "title": "Applicability of Short Term Additional Surveillance Measure (ST-ASM)",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-38/20260909-38.pdf",
-   "date": "2026-09-09",
-   "time": "19:11",
-   "category": "Surveillance",
-   "ref": "20260909-38",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "255799388863",
-   "source": "BSE",
-   "title": "Enhanced Surveillance Measure (ESM)",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-37/20260909-37.pdf",
-   "date": "2026-09-09",
-   "time": "19:11",
-   "category": "Surveillance",
-   "ref": "20260909-37",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "21abacd12163",
-   "source": "BSE",
-   "title": "Graded Surveillance Measure (GSM) - List of securities moving into their respective GSM Stages",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-36/20260909-36.pdf",
-   "date": "2026-09-09",
-   "time": "19:11",
-   "category": "Surveillance",
-   "ref": "20260909-36",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "c30a4dcb1dc0",
-   "source": "BSE",
-   "title": "Applicability of Long Term Additional Surveillance Measure (LT-ASM)",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-34/20260909-34.pdf",
-   "date": "2026-09-09",
-   "time": "19:10",
-   "category": "Surveillance",
-   "ref": "20260909-34",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "4c7336efc497",
-   "source": "BSE",
-   "title": "CHANGES IN PRICE BAND",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-35/20260909-35.pdf",
-   "date": "2026-09-09",
-   "time": "19:10",
-   "category": "Surveillance",
-   "ref": "20260909-35",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "2ff3822375b1",
-   "source": "BSE",
-   "title": "Listing of new Securities of Mac Hotels Limited.",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-33/20260909-33.pdf",
-   "date": "2026-09-09",
-   "time": "18:43",
-   "category": "Listing",
-   "ref": "20260909-33",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "bb598850e69e",
-   "source": "BSE",
-   "title": "Listing of new Securities of Lokesh Machines Limited.",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-32/20260909-32.pdf",
-   "date": "2026-09-09",
-   "time": "18:40",
-   "category": "Listing",
-   "ref": "20260909-32",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "3215c9bcb44a",
-   "source": "BSE",
-   "title": "Clarification Received from the Company on News Article",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-31/20260909-31.pdf",
-   "date": "2026-09-09",
-   "time": "18:22",
-   "category": "Notice",
-   "ref": "20260909-31",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "08c2530b2bf7",
-   "source": "BSE",
-   "title": "Listing of New Securities of L. T. ELEVATOR LIMITED",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-30/20260909-30.pdf",
-   "date": "2026-09-09",
-   "time": "18:22",
-   "category": "Listing",
-   "ref": "20260909-30",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "da7557e64449",
-   "source": "BSE",
-   "title": "Listing of New securities of NHC Foods Ltd.",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-29/20260909-29.pdf",
-   "date": "2026-09-09",
-   "time": "18:21",
-   "category": "Listing",
-   "ref": "20260909-29",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "f0887a9383fc",
-   "source": "BSE",
-   "title": "Launch of New Fund Offer for Specialized Investment Funds (SIF) of EDELWEISS MUTUAL FUND on BSE StAR MF Platform",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-28/20260909-28.pdf",
-   "date": "2026-09-09",
-   "time": "18:15",
-   "category": "Mutual Funds",
-   "ref": "20260909-28",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "dc665cefe00c",
-   "source": "BSE",
-   "title": "Availability of MONARCH OVERNIGHT FUND scheme for ongoing transactions on BSE StAR MF Platform",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-27/20260909-27.pdf",
-   "date": "2026-09-09",
-   "time": "18:13",
-   "category": "Mutual Funds",
-   "ref": "20260909-27",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "4da36dcc9c13",
-   "source": "BSE",
-   "title": "Launch of New Fund Offer (NFO) with SIP Facility of INVESCO MUTUAL FUND on BSE StAR MF Platform – Update",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-26/20260909-26.pdf",
-   "date": "2026-09-09",
-   "time": "18:12",
-   "category": "Mutual Funds",
-   "ref": "20260909-26",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "dbdc3dc37923",
-   "source": "BSE",
-   "title": "Clarification Received from the Companies",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-25/20260909-25.pdf",
-   "date": "2026-09-09",
-   "time": "18:10",
-   "category": "Notice",
-   "ref": "20260909-25",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "392822df3cd2",
-   "source": "BSE",
-   "title": "Merger of ICICI Prudential Nifty SDL Sep 2026 Index Fund to ICICI Prudential Corporate Bond Fund scheme on BSE StAR MF Platform.",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-24/20260909-24.pdf",
-   "date": "2026-09-09",
-   "time": "18:09",
-   "category": "Mutual Funds",
-   "ref": "20260909-24",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "112ef5976a2a",
-   "source": "BSE",
-   "title": "Update Regarding debt securities of Green Gold Animation Private Ltd",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-23/20260909-23.pdf",
-   "date": "2026-09-09",
-   "time": "18:09",
-   "category": "Debt",
-   "ref": "20260909-23",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "96d602533dc2",
-   "source": "BSE",
-   "title": "Listing of privately placed securities on the debt market segment of the Exchange",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-22/20260909-22.pdf",
-   "date": "2026-09-09",
-   "time": "18:01",
-   "category": "Listing",
-   "ref": "20260909-22",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "bcb2980f4eac",
-   "source": "BSE",
-   "title": "Mardia Samyoung Capillary Tubes Company Limited",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-21/20260909-21.pdf",
-   "date": "2026-09-09",
-   "time": "17:41",
-   "category": "Notice",
-   "ref": "20260909-21",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "c995e671343f",
-   "source": "BSE",
-   "title": "Public Issue of Maharaja & Speedex India Private Limited - Allocation to Anchor Investors",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-20/20260909-20.pdf",
-   "date": "2026-09-09",
-   "time": "17:40",
-   "category": "Listing",
-   "ref": "20260909-20",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "eaebd1737384",
-   "source": "BSE",
-   "title": "Settlement Schedule Offer to Buy – Acquisition Window (Buyback) for PVR INOX LIMITED",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-19/20260909-19.pdf",
-   "date": "2026-09-09",
-   "time": "17:24",
-   "category": "Corporate Action",
-   "ref": "20260909-19",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "80c352ad5001",
-   "source": "BSE",
-   "title": "Suspension of Trading in Debentures and Bonds of Companies",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-18/20260909-18.pdf",
-   "date": "2026-09-09",
-   "time": "17:23",
-   "category": "Debt",
-   "ref": "20260909-18",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "c139d0541331",
-   "source": "BSE",
-   "title": "Part-Redemption of Debentures of Suruchi Properties Private Limited",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-17/20260909-17.pdf",
-   "date": "2026-09-09",
-   "time": "17:22",
-   "category": "Debt",
-   "ref": "20260909-17",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "471c95d28544",
-   "source": "BSE",
-   "title": "Listing of New Securities of SIGMA ADVANCED SYSTEMS LIMITED",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-16/20260909-16.pdf",
-   "date": "2026-09-09",
-   "time": "17:20",
-   "category": "Listing",
-   "ref": "20260909-16",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "aa4f33c06084",
-   "source": "BSE",
-   "title": "Public Issue of RAKSAN TRANSFORMERS LIMITED - Allocation to Anchor Investors",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-15/20260909-15.pdf",
-   "date": "2026-09-09",
-   "time": "17:01",
-   "category": "Listing",
-   "ref": "20260909-15",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "80c4297cfd92",
-   "source": "BSE",
-   "title": "Public Issue of Om Galaxy Limited - Allocation to Anchor Investors",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-14/20260909-14.pdf",
-   "date": "2026-09-09",
-   "time": "17:01",
-   "category": "Listing",
-   "ref": "20260909-14",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "91792175b646",
-   "source": "BSE",
-   "title": "Update Regarding debt securities of IndiGrid Infrastructure Trust",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-13/20260909-13.pdf",
-   "date": "2026-09-09",
-   "time": "16:27",
-   "category": "Debt",
-   "ref": "20260909-13",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "9b3ea071d4db",
-   "source": "BSE",
-   "title": "Listing of further securities issued by the companies under ESOP / ESOS",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-11/20260909-11.pdf",
-   "date": "2026-09-09",
-   "time": "16:21",
-   "category": "Listing",
-   "ref": "20260909-11",
-   "first_seen": "2026-09-09T17:10:04+00:00"
-  },
-  {
-   "id": "5f888a27978a",
-   "source": "BSE",
-   "title": "Offer to Buy – Acquisition Window (Buyback) for PVR INOX LIMITED – Live Activities Schedule",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260909-12/20260909-12.pdf",
-   "date": "2026-09-09",
-   "time": "16:21",
-   "category": "Corporate Action",
-   "ref": "20260909-12",
    "first_seen": "2026-09-09T17:10:04+00:00"
   }
  ]
