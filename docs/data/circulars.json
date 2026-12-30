@@ -1,35 +1,277 @@
 {
  "site": "myfinancial · Official Circulars",
- "generated_at": "2026-12-29T20:47:53+00:00",
+ "generated_at": "2026-12-30T11:53:55+00:00",
  "sources": {
   "SEBI": {
    "feed": "https://www.sebi.gov.in/sebirss.xml",
    "ok": true,
-   "last_success": "2026-12-29T20:47:53+00:00",
+   "last_success": "2026-12-30T11:53:55+00:00",
    "last_count": 30,
-   "last_new": 1,
+   "last_new": 3,
    "error": null,
    "last_attempt": "2026-11-28T12:59:47+00:00"
   },
   "NSE": {
    "feed": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
    "ok": true,
-   "last_success": "2026-12-29T20:47:53+00:00",
-   "last_count": 30,
-   "last_new": 24,
+   "last_success": "2026-12-30T11:53:55+00:00",
+   "last_count": 8,
+   "last_new": 8,
    "error": null
   },
   "BSE": {
    "feed": "https://www.bseindia.com/data/xml/notices.xml",
    "ok": true,
-   "last_success": "2026-12-29T20:47:53+00:00",
-   "last_count": 55,
-   "last_new": 29,
+   "last_success": "2026-12-30T11:53:55+00:00",
+   "last_count": 13,
+   "last_new": 13,
    "error": null
   }
  },
  "count": 6000,
  "items": [
+  {
+   "id": "b9027cd8a6bf",
+   "source": "BSE",
+   "title": "Cancellation of shifting of scrips to ‘Z’/‘MT’ group",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261230-13/20261230-13.pdf",
+   "date": "2026-12-30",
+   "time": "16:58",
+   "category": "Notice",
+   "ref": "20261230-13",
+   "first_seen": "2026-12-30T11:53:55+00:00"
+  },
+  {
+   "id": "dfe9ec1be48a",
+   "source": "BSE",
+   "title": "Changes to BSE Indices",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261230-11/20261230-11.pdf",
+   "date": "2026-12-30",
+   "time": "16:13",
+   "category": "Notice",
+   "ref": "20261230-11",
+   "first_seen": "2026-12-30T11:53:55+00:00"
+  },
+  {
+   "id": "6f1ffc794443",
+   "source": "BSE",
+   "title": "Additions to BSE indices",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261230-12/20261230-12.pdf",
+   "date": "2026-12-30",
+   "time": "16:13",
+   "category": "Notice",
+   "ref": "20261230-12",
+   "first_seen": "2026-12-30T11:53:55+00:00"
+  },
+  {
+   "id": "bf9dcf1a31c6",
+   "source": "BSE",
+   "title": "Availability of ABAKKUS DYNAMIC ASSET ALLOCATION FUND for ongoing transactions on BSE StAR MF Platform",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261230-10/20261230-10.pdf",
+   "date": "2026-12-30",
+   "time": "15:43",
+   "category": "Mutual Funds",
+   "ref": "20261230-10",
+   "first_seen": "2026-12-30T11:53:55+00:00"
+  },
+  {
+   "id": "aca7ec1b7827",
+   "source": "BSE",
+   "title": "Advertisement Code for Online Bond Platform Providers (OBPPs)",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261230-9/20261230-9.pdf",
+   "date": "2026-12-30",
+   "time": "15:41",
+   "category": "Debt",
+   "ref": "20261230-9",
+   "first_seen": "2026-12-30T11:53:55+00:00"
+  },
+  {
+   "id": "5090e96d3387",
+   "source": "BSE",
+   "title": "Voluntary Closure of Business – Shailesh Shah Securities Pvt.Ltd.",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261230-8/20261230-8.pdf",
+   "date": "2026-12-30",
+   "time": "15:05",
+   "category": "Notice",
+   "ref": "20261230-8",
+   "first_seen": "2026-12-30T11:53:55+00:00"
+  },
+  {
+   "id": "1d7a3af53084",
+   "source": "BSE",
+   "title": "Demat Auction 786",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261230-7/20261230-7.pdf",
+   "date": "2026-12-30",
+   "time": "14:14",
+   "category": "Clearing & Settlement",
+   "ref": "20261230-7",
+   "first_seen": "2026-12-30T11:53:55+00:00"
+  },
+  {
+   "id": "dc499da87cec",
+   "source": "BSE",
+   "title": "Listing of privately placed securities on the debt market segment of the Exchange",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261230-6/20261230-6.pdf",
+   "date": "2026-12-30",
+   "time": "13:03",
+   "category": "Listing",
+   "ref": "20261230-6",
+   "first_seen": "2026-12-30T11:53:55+00:00"
+  },
+  {
+   "id": "9c142d7ffdde",
+   "source": "BSE",
+   "title": "Suspension of Trading in Debentures and Bonds of Companies",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261230-5/20261230-5.pdf",
+   "date": "2026-12-30",
+   "time": "12:52",
+   "category": "Debt",
+   "ref": "20261230-5",
+   "first_seen": "2026-12-30T11:53:55+00:00"
+  },
+  {
+   "id": "f5408ec5e014",
+   "source": "BSE",
+   "title": "Suspension of Trading in T-bills/Government Securities",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261230-3/20261230-3.pdf",
+   "date": "2026-12-30",
+   "time": "12:51",
+   "category": "Trading",
+   "ref": "20261230-3",
+   "first_seen": "2026-12-30T11:53:55+00:00"
+  },
+  {
+   "id": "2536b2849948",
+   "source": "BSE",
+   "title": "Change In Name of Company - Jhaveri Credits & Capital Ltd",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261230-4/20261230-4.pdf",
+   "date": "2026-12-30",
+   "time": "12:51",
+   "category": "Notice",
+   "ref": "20261230-4",
+   "first_seen": "2026-12-30T11:53:55+00:00"
+  },
+  {
+   "id": "612b1a917fb0",
+   "source": "BSE",
+   "title": "Change in group of equity shares of Maharaja Polyfab Limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261230-1/20261230-1.pdf",
+   "date": "2026-12-30",
+   "time": "11:18",
+   "category": "Notice",
+   "ref": "20261230-1",
+   "first_seen": "2026-12-30T11:53:55+00:00"
+  },
+  {
+   "id": "0f2b40073b07",
+   "source": "BSE",
+   "title": "Change in group of equity shares of Krishna Buildspace Limited",
+   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261230-2/20261230-2.pdf",
+   "date": "2026-12-30",
+   "time": "11:18",
+   "category": "Notice",
+   "ref": "20261230-2",
+   "first_seen": "2026-12-30T11:53:55+00:00"
+  },
+  {
+   "id": "e70e23485493",
+   "source": "NSE",
+   "title": "Listing of privately placed securities on the debt market segment of the Exchange",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78290.pdf",
+   "date": "2026-12-30",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78290",
+   "first_seen": "2026-12-30T11:53:55+00:00"
+  },
+  {
+   "id": "e6c120eaf51c",
+   "source": "NSE",
+   "title": "List of Securities Moving to Stage II of Graded Surveillance Measure (GSM)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/SURV78284.pdf",
+   "date": "2026-12-30",
+   "time": null,
+   "category": "Surveillance",
+   "ref": "SURV78284",
+   "first_seen": "2026-12-30T11:53:55+00:00"
+  },
+  {
+   "id": "d05957521a55",
+   "source": "NSE",
+   "title": "Introduction of Corporate Bond Index Futures (CBIF) Contracts on Nifty Bharat Bond Index - April 2030",
+   "url": "https://nsearchives.nseindia.com/content/circulars/FAOP78289.pdf",
+   "date": "2026-12-30",
+   "time": null,
+   "category": "Futures & Options",
+   "ref": "FAOP78289",
+   "first_seen": "2026-12-30T11:53:55+00:00"
+  },
+  {
+   "id": "90a6e7c94f36",
+   "source": "NSE",
+   "title": "Advertisement Code for Online Bond Platform Providers (OBPPs)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/COMP78280.pdf",
+   "date": "2026-12-30",
+   "time": null,
+   "category": "COMP",
+   "ref": "COMP78280",
+   "first_seen": "2026-12-30T11:53:55+00:00"
+  },
+  {
+   "id": "80fbfe932ffb",
+   "source": "NSE",
+   "title": "Trade for Trade - Krishna Buildspace Limited (IPO)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78250.pdf",
+   "date": "2026-12-30",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78250",
+   "first_seen": "2026-12-30T11:53:55+00:00"
+  },
+  {
+   "id": "7b70add64192",
+   "source": "NSE",
+   "title": "Suspension of trading in Non-Convertible Securities (Privately Placed)",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78283.pdf",
+   "date": "2026-12-30",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78283",
+   "first_seen": "2026-12-30T11:53:55+00:00"
+  },
+  {
+   "id": "584367da85d2",
+   "source": "SEBI",
+   "title": "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
+   "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-third-amendment-regulations-2026_106531.html",
+   "date": "2026-12-30",
+   "time": null,
+   "category": "Regulation",
+   "ref": null,
+   "first_seen": "2026-12-30T11:53:55+00:00"
+  },
+  {
+   "id": "4806c147e601",
+   "source": "NSE",
+   "title": "Listing of Treasury Bills (T-bills) and State Development Loans (SDLs) on capital market segment",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78288.pdf",
+   "date": "2026-12-30",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78288",
+   "first_seen": "2026-12-30T11:53:55+00:00"
+  },
+  {
+   "id": "0fc903b7941e",
+   "source": "NSE",
+   "title": "Listing of privately placed securities on capital market segment",
+   "url": "https://nsearchives.nseindia.com/content/circulars/CML78292.pdf",
+   "date": "2026-12-30",
+   "time": null,
+   "category": "Listing",
+   "ref": "CML78292",
+   "first_seen": "2026-12-30T11:53:55+00:00"
+  },
   {
    "id": "3220deecae63",
    "source": "BSE",
@@ -658,6 +900,17 @@
    "first_seen": "2026-12-29T20:47:53+00:00"
   },
   {
+   "id": "f335f94b799c",
+   "source": "SEBI",
+   "title": "Securities and Exchange Board of India (Employees' Service) Regulations, 2001 [Last amended on December 29, 2026]",
+   "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-regulations-2001-last-amended-on-december-29-2026-_106530.html",
+   "date": "2026-12-29",
+   "time": null,
+   "category": "Regulation",
+   "ref": null,
+   "first_seen": "2026-12-30T11:53:55+00:00"
+  },
+  {
    "id": "ed49f5036cad",
    "source": "NSE",
    "title": "Revised Settlement Calendar for Takeover Offer under Tender Offer scheme of Tribhovandas Bhimji Zaveri Limited",
@@ -755,6 +1008,17 @@
    "category": "Futures & Options",
    "ref": "FAOP78264",
    "first_seen": "2026-12-29T20:47:53+00:00"
+  },
+  {
+   "id": "d2a328593793",
+   "source": "SEBI",
+   "title": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
+   "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-second-amendment-regulations-2026_106533.html",
+   "date": "2026-12-29",
+   "time": null,
+   "category": "Regulation",
+   "ref": null,
+   "first_seen": "2026-12-30T11:53:55+00:00"
   },
   {
    "id": "d277df4f2462",
@@ -65765,270 +66029,6 @@
    "category": "Mutual Funds",
    "ref": "20260910-35",
    "first_seen": "2026-09-10T17:01:08+00:00"
-  },
-  {
-   "id": "ede620189c8c",
-   "source": "BSE",
-   "title": "Change in settlement type of SBI BALANCED HYBRID FUND on BSE StAR MF platform",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260910-34/20260910-34.pdf",
-   "date": "2026-09-10",
-   "time": "19:20",
-   "category": "Mutual Funds",
-   "ref": "20260910-34",
-   "first_seen": "2026-09-10T17:01:08+00:00"
-  },
-  {
-   "id": "b0254ec15952",
-   "source": "BSE",
-   "title": "Change in scheme name of TRUST Mutual Fund on BSE StAR MF Platform",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260910-33/20260910-33.pdf",
-   "date": "2026-09-10",
-   "time": "19:16",
-   "category": "Mutual Funds",
-   "ref": "20260910-33",
-   "first_seen": "2026-09-10T17:01:08+00:00"
-  },
-  {
-   "id": "f24badd5d336",
-   "source": "BSE",
-   "title": "Availability of INVESCO INDIA PHARMA AND HEALTHCARE FUND for ongoing transactions on the BSE StAR MF Platform",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260910-32/20260910-32.pdf",
-   "date": "2026-09-10",
-   "time": "19:14",
-   "category": "Mutual Funds",
-   "ref": "20260910-32",
-   "first_seen": "2026-09-10T17:01:08+00:00"
-  },
-  {
-   "id": "64d68c3a3e42",
-   "source": "BSE",
-   "title": "Availability QUANTUM FLEXI CAP FUND for ongoing transactions on BSE StAR MF Platform",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260910-31/20260910-31.pdf",
-   "date": "2026-09-10",
-   "time": "19:13",
-   "category": "Mutual Funds",
-   "ref": "20260910-31",
-   "first_seen": "2026-09-10T17:01:08+00:00"
-  },
-  {
-   "id": "cc13270d2279",
-   "source": "BSE",
-   "title": "Availability ITI MULTI ASSET ALLOCATION FUND for ongoing transactions on BSE StAR MF Platform",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260910-30/20260910-30.pdf",
-   "date": "2026-09-10",
-   "time": "19:12",
-   "category": "Mutual Funds",
-   "ref": "20260910-30",
-   "first_seen": "2026-09-10T17:01:08+00:00"
-  },
-  {
-   "id": "88bfa94e903a",
-   "source": "BSE",
-   "title": "Clarification Received from the Companies",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260910-29/20260910-29.pdf",
-   "date": "2026-09-10",
-   "time": "19:03",
-   "category": "Notice",
-   "ref": "20260910-29",
-   "first_seen": "2026-09-10T17:01:08+00:00"
-  },
-  {
-   "id": "36eee865d83a",
-   "source": "BSE",
-   "title": "Listing of new securities of MBL Infrastructure Limited",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260910-28/20260910-28.pdf",
-   "date": "2026-09-10",
-   "time": "18:35",
-   "category": "Listing",
-   "ref": "20260910-28",
-   "first_seen": "2026-09-10T17:01:08+00:00"
-  },
-  {
-   "id": "68a138e10675",
-   "source": "BSE",
-   "title": "Listing of new securities of Genus Prime Infra Limited",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260910-27/20260910-27.pdf",
-   "date": "2026-09-10",
-   "time": "18:34",
-   "category": "Listing",
-   "ref": "20260910-27",
-   "first_seen": "2026-09-10T17:01:08+00:00"
-  },
-  {
-   "id": "9f6078d2ec82",
-   "source": "BSE",
-   "title": "Listing of new Treasury Bills (T-Bills)",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260910-26/20260910-26.pdf",
-   "date": "2026-09-10",
-   "time": "18:23",
-   "category": "Listing",
-   "ref": "20260910-26",
-   "first_seen": "2026-09-10T17:01:08+00:00"
-  },
-  {
-   "id": "49522c2f7151",
-   "source": "BSE",
-   "title": "Clarification Received from the Company on News Article",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260910-25/20260910-25.pdf",
-   "date": "2026-09-10",
-   "time": "18:22",
-   "category": "Notice",
-   "ref": "20260910-25",
-   "first_seen": "2026-09-10T17:01:08+00:00"
-  },
-  {
-   "id": "24a76c023efa",
-   "source": "BSE",
-   "title": "Public Issue of CENTURY BUSINESS MEDIA LIMITED - Allocation to Anchor Investors",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260910-24/20260910-24.pdf",
-   "date": "2026-09-10",
-   "time": "17:58",
-   "category": "Listing",
-   "ref": "20260910-24",
-   "first_seen": "2026-09-10T17:01:08+00:00"
-  },
-  {
-   "id": "61ddf21429c4",
-   "source": "BSE",
-   "title": "Listing of New Securities of Arihant Foundations & Housing Ltd.",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260910-23/20260910-23.pdf",
-   "date": "2026-09-10",
-   "time": "17:52",
-   "category": "Listing",
-   "ref": "20260910-23",
-   "first_seen": "2026-09-10T17:01:08+00:00"
-  },
-  {
-   "id": "fcc5c7d6bede",
-   "source": "BSE",
-   "title": "Listing of Dollex Agrotech Limited",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260910-22/20260910-22.pdf",
-   "date": "2026-09-10",
-   "time": "17:29",
-   "category": "Listing",
-   "ref": "20260910-22",
-   "first_seen": "2026-09-10T17:01:08+00:00"
-  },
-  {
-   "id": "cc87ced48f8a",
-   "source": "BSE",
-   "title": "Update Regarding debt securities of Keelz Facility Management Services Private Limited",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260910-21/20260910-21.pdf",
-   "date": "2026-09-10",
-   "time": "17:16",
-   "category": "Debt",
-   "ref": "20260910-21",
-   "first_seen": "2026-09-10T17:01:08+00:00"
-  },
-  {
-   "id": "80cb4306ffde",
-   "source": "BSE",
-   "title": "Part Redemption of Debentures of GREAVES FINANCE LIMITED",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260910-20/20260910-20.pdf",
-   "date": "2026-09-10",
-   "time": "17:14",
-   "category": "Debt",
-   "ref": "20260910-20",
-   "first_seen": "2026-09-10T17:01:08+00:00"
-  },
-  {
-   "id": "c804f9cd6eb9",
-   "source": "BSE",
-   "title": "Listing of further securities issued by the companies under ESOP / ESOS",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260910-19/20260910-19.pdf",
-   "date": "2026-09-10",
-   "time": "16:56",
-   "category": "Listing",
-   "ref": "20260910-19",
-   "first_seen": "2026-09-10T17:01:08+00:00"
-  },
-  {
-   "id": "7cb45dbc53ff",
-   "source": "BSE",
-   "title": "Listing of new securities of Prabha Energy Limited",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260910-18/20260910-18.pdf",
-   "date": "2026-09-10",
-   "time": "16:36",
-   "category": "Listing",
-   "ref": "20260910-18",
-   "first_seen": "2026-09-10T17:01:08+00:00"
-  },
-  {
-   "id": "e813179baefd",
-   "source": "BSE",
-   "title": "Listing of privately placed securities on the debt market segment of the Exchange",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260910-17/20260910-17.pdf",
-   "date": "2026-09-10",
-   "time": "16:10",
-   "category": "Listing",
-   "ref": "20260910-17",
-   "first_seen": "2026-09-10T17:01:08+00:00"
-  },
-  {
-   "id": "5502bc24f1d7",
-   "source": "BSE",
-   "title": "Financial Disincentive (Charges) for not uploading the TWS/ETI/BOLTPLUS Location information for the month August 2026.",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260910-16/20260910-16.pdf",
-   "date": "2026-09-10",
-   "time": "15:19",
-   "category": "Notice",
-   "ref": "20260910-16",
-   "first_seen": "2026-09-10T17:01:08+00:00"
-  },
-  {
-   "id": "51d45c36a881",
-   "source": "BSE",
-   "title": "Part Redemption of Debentures and Bonds of Companies",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260910-15/20260910-15.pdf",
-   "date": "2026-09-10",
-   "time": "14:04",
-   "category": "Debt",
-   "ref": "20260910-15",
-   "first_seen": "2026-09-10T08:57:28+00:00"
-  },
-  {
-   "id": "ed6c0577c1ac",
-   "source": "BSE",
-   "title": "Rights Issue of CENTURY EXTRUSIONS LTD (Scrip Code- 500083)",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260910-14/20260910-14.pdf",
-   "date": "2026-09-10",
-   "time": "13:59",
-   "category": "Listing",
-   "ref": "20260910-14",
-   "first_seen": "2026-09-10T08:57:28+00:00"
-  },
-  {
-   "id": "4f164da039d8",
-   "source": "BSE",
-   "title": "Part Redemption of Debt Securities of the Companies.",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260910-13/20260910-13.pdf",
-   "date": "2026-09-10",
-   "time": "13:51",
-   "category": "Debt",
-   "ref": "20260910-13",
-   "first_seen": "2026-09-10T08:57:28+00:00"
-  },
-  {
-   "id": "fca9fb7e3399",
-   "source": "BSE",
-   "title": "Part Redemption of Debentures of Companies.",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260910-12/20260910-12.pdf",
-   "date": "2026-09-10",
-   "time": "13:45",
-   "category": "Debt",
-   "ref": "20260910-12",
-   "first_seen": "2026-09-10T08:57:28+00:00"
-  },
-  {
-   "id": "3e5faf8ec989",
-   "source": "BSE",
-   "title": "Change in Name of Company - Pritish Nandy Communications Ltd",
-   "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260910-11/20260910-11.pdf",
-   "date": "2026-09-10",
-   "time": "13:35",
-   "category": "Notice",
-   "ref": "20260910-11",
-   "first_seen": "2026-09-10T08:57:28+00:00"
   }
  ]
 }
