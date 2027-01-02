@@ -1,30 +1,30 @@
 {
  "site": "myfinancial · Official Circulars",
- "generated_at": "2027-01-01T20:52:32+00:00",
+ "generated_at": "2027-01-02T11:30:00+00:00",
  "sources": {
   "SEBI": {
    "feed": "https://www.sebi.gov.in/sebirss.xml",
    "ok": true,
-   "last_success": "2027-01-01T20:52:32+00:00",
+   "last_success": "2027-01-02T11:30:00+00:00",
    "last_count": 30,
-   "last_new": 1,
+   "last_new": 0,
    "error": null,
    "last_attempt": "2026-11-28T12:59:47+00:00"
   },
   "NSE": {
    "feed": "https://nsearchives.nseindia.com/content/RSS/Circulars.xml",
    "ok": true,
-   "last_success": "2027-01-01T20:52:32+00:00",
+   "last_success": "2027-01-02T11:30:00+00:00",
    "last_count": 31,
-   "last_new": 7,
+   "last_new": 0,
    "error": null
   },
   "BSE": {
    "feed": "https://www.bseindia.com/data/xml/notices.xml",
    "ok": true,
-   "last_success": "2027-01-01T20:52:32+00:00",
+   "last_success": "2027-01-02T11:30:00+00:00",
    "last_count": 46,
-   "last_new": 29,
+   "last_new": 0,
    "error": null
   }
  },
